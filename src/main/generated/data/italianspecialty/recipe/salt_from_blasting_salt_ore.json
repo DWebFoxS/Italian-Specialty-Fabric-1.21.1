@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.25,
+  "group": "salt",
+  "ingredient": {
+    "item": "italianspecialty:salt_ore"
+  },
+  "result": {
+    "id": "italianspecialty:salt"
+  }
+}

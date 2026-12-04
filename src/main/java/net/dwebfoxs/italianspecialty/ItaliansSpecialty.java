@@ -1,8 +1,10 @@
 package net.dwebfoxs.italianspecialty;
 
+import net.dwebfoxs.italianspecialty.block.ItaSpBlocks;
+import net.dwebfoxs.italianspecialty.item.ItaSpItemGroups;
+import net.dwebfoxs.italianspecialty.item.ItaSpItems;
+import net.dwebfoxs.italianspecialty.util.ItaSpLootTableModifiers;
 import net.fabricmc.api.ModInitializer;
-
-import net.minecraft.util.Identifier;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -13,7 +15,11 @@ public class ItaliansSpecialty implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+        ItaSpItemGroups.registerItalianSpecialtyItemGroups();
 
-		LOGGER.info("Hello Fabric world!");
+        ItaSpItems.registerItalianSpecialtyItems();
+        ItaSpBlocks.registerItalianSpecialtyBlocks();
+
+        ItaSpLootTableModifiers.modifyLootTables();
 	}
 }

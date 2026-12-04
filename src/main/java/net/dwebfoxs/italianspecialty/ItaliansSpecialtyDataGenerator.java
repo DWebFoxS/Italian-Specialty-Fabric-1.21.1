@@ -1,11 +1,26 @@
 package net.dwebfoxs.italianspecialty;
 
+import net.dwebfoxs.italianspecialty.datagen.*;
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
+import net.minecraft.registry.RegistryBuilder;
+import net.minecraft.registry.RegistryKeys;
 
 public class ItaliansSpecialtyDataGenerator implements DataGeneratorEntrypoint {
 	@Override
 	public void onInitializeDataGenerator(FabricDataGenerator fabricDataGenerator) {
+        FabricDataGenerator.Pack pack = fabricDataGenerator.createPack();
 
+        pack.addProvider(ItaSpBlockTagProvider::new);
+        pack.addProvider(ItaSpItemTagProvider::new);
+        pack.addProvider(ItaSpLootTableProvider::new);
+        pack.addProvider(ItaSpModelProvider::new);
+        pack.addProvider(ItaSpRecipeProvider::new);
+        pack.addProvider(ItaSpRegistryDataGenerator::new);
 	}
+
+    @Override
+    public void buildRegistry(RegistryBuilder registryBuilder) {
+
+    }
 }
