@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "italianspecialty",
+	"version": "${version}",
+	"name": "Italians Specialty",
+	"description": "With this mod you can have fun making Pizza and become a master chef!",
+	"authors": [
+		"D_WebFoxS"
+	],
+	"contact": {
+		"homepage": "https://dwebfoxs.net",
+		"sources": "https://github.com/Italian-Specialty-Fabric-1.21.1"
+	},
+	"license": "MIT",
+	"icon": "assets/italianspecialty/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.dwebfoxs.italianspecialty.ItaliansSpecialty"
+		],
+		"fabric-datagen": [
+			"net.dwebfoxs.italianspecialty.ItaliansSpecialtyDataGenerator"
+		],
+        "client": [
+            "net.dwebfoxs.italianspecialty.ItalianSpecialtyClient"
+      ]
+	},
+	"mixins": [
+		"italianspecialty.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
