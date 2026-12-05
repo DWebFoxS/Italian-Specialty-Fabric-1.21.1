@@ -3,9 +3,12 @@ package net.dwebfoxs.italianspecialty;
 import net.dwebfoxs.italianspecialty.block.ItaSpBlocks;
 import net.dwebfoxs.italianspecialty.item.ItaSpItemGroups;
 import net.dwebfoxs.italianspecialty.item.ItaSpItems;
+import net.dwebfoxs.italianspecialty.util.ItaSpCauldronSalting;
 import net.dwebfoxs.italianspecialty.util.ItaSpLootTableModifiers;
+import net.dwebfoxs.italianspecialty.world.gen.ItaSpWorldGeneration;
 import net.fabricmc.api.ModInitializer;
 
+import net.fabricmc.fabric.api.registry.CompostingChanceRegistry;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -21,5 +24,12 @@ public class ItaliansSpecialty implements ModInitializer {
         ItaSpBlocks.registerItalianSpecialtyBlocks();
 
         ItaSpLootTableModifiers.modifyLootTables();
+
+        ItaSpWorldGeneration.generateItaSpWorldGen();
+
+        ItaSpCauldronSalting.registerCauldronSalting();
+
+        CompostingChanceRegistry.INSTANCE.add(ItaSpItems.TOMATO, 0.75f);
+        CompostingChanceRegistry.INSTANCE.add(ItaSpItems.TOMATO_SEEDS, 0.25f);
 	}
 }

@@ -20,8 +20,8 @@ public class ItaSpItemGroups {
                         entries.add(ItaSpItems.TOMATO_SEEDS);
                         entries.add(ItaSpItems.SALT);
                         entries.add(ItaSpItems.ABOMASUM);
-                        entries.add(ItaSpItems.SALTED_ABOMASUM);
-                        entries.add(ItaSpItems.DRIED_ABOMASUM);
+                        entries.add(ItaSpBlocks.SALTED_ABOMASUM);
+                        entries.add(ItaSpBlocks.DRIED_ABOMASUM);
                         entries.add(ItaSpItems.BOTTLED_RENNET);
                     }).build());
 

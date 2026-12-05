@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "italianspecialty:block/dried_abomasum",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "italianspecialty:block/dried_abomasum"
+    },
+    "facing=south": {
+      "model": "italianspecialty:block/dried_abomasum",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "italianspecialty:block/dried_abomasum",
+      "y": 270
+    }
+  }
+}

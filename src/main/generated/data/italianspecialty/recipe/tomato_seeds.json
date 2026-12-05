@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "italianspecialty:tomato"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "italianspecialty:tomato_seeds"
+  }
+}

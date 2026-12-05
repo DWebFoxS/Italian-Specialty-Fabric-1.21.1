@@ -1,32 +1,32 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_salt": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "italianspecialty:tomato_seeds"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tomato": {
       "conditions": {
         "items": [
           {
-            "items": "italianspecialty:salt"
+            "items": "italianspecialty:tomato"
           }
         ]
       },
       "trigger": "minecraft:inventory_changed"
-    },
-    "has_the_recipe": {
-      "conditions": {
-        "recipe": "italianspecialty:salt_from_blasting_salt"
-      },
-      "trigger": "minecraft:recipe_unlocked"
     }
   },
   "requirements": [
     [
       "has_the_recipe",
-      "has_salt"
+      "has_tomato"
     ]
   ],
   "rewards": {
     "recipes": [
-      "italianspecialty:salt_from_blasting_salt"
+      "italianspecialty:tomato_seeds"
     ]
   }
 }
