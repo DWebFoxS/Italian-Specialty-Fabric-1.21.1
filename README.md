@@ -1,8 +1,7 @@
 # Italians Specialty
 
-## Setup
-
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+## Description
+with this mod you can bake pizza not only to eat it your self but to serve NPC the will spawn and come to your restaurant, right now it's still a work in progress.
 
 ## License
 
