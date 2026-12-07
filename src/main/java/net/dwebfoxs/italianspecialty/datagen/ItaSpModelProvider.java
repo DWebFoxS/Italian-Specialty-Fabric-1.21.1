@@ -30,6 +30,8 @@ public class ItaSpModelProvider extends FabricModelProvider {
         itemModelGenerator.register(ItaSpItems.SALT, Models.GENERATED);
         itemModelGenerator.register(ItaSpItems.ABOMASUM, Models.GENERATED);
         itemModelGenerator.register(ItaSpItems.TOMATO, Models.GENERATED);
+        itemModelGenerator.register(ItaSpItems.BOILED_TOMATO, Models.GENERATED);
+        itemModelGenerator.register(ItaSpItems.TOMATO_SOUP, Models.GENERATED);
         itemModelGenerator.register(ItaSpItems.BOTTLED_RENNET, Models.GENERATED);
         itemModelGenerator.register(ItaSpBlocks.SALTED_ABOMASUM.asItem(), Models.GENERATED);
         itemModelGenerator.register(ItaSpBlocks.DRIED_ABOMASUM.asItem(), Models.GENERATED);

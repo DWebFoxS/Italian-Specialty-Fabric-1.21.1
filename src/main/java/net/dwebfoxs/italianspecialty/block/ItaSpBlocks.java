@@ -1,6 +1,7 @@
 package net.dwebfoxs.italianspecialty.block;
 
 import net.dwebfoxs.italianspecialty.ItaliansSpecialty;
+import net.dwebfoxs.italianspecialty.block.custom.CookingPotBlock;
 import net.dwebfoxs.italianspecialty.block.custom.DriedAbomasumBlock;
 import net.dwebfoxs.italianspecialty.block.custom.SaltedAbomasumBlock;
 import net.dwebfoxs.italianspecialty.block.custom.TomatoCropBlock;
@@ -23,8 +24,12 @@ public class ItaSpBlocks {
             new SaltedAbomasumBlock(AbstractBlock.Settings.create().nonOpaque().ticksRandomly().strength(0.2f).sounds(BlockSoundGroup.SAND)));
     public static final Block DRIED_ABOMASUM = registerBlock("dried_abomasum",
             new DriedAbomasumBlock(AbstractBlock.Settings.create().nonOpaque().strength(0.2f).sounds(BlockSoundGroup.SAND)));
+
     public static final Block TOMATO_CROP = registerBlockWithoutItem("tomato_crop",
             new TomatoCropBlock(AbstractBlock.Settings.create().noCollision().ticksRandomly().breakInstantly().sounds(BlockSoundGroup.CROP).pistonBehavior(PistonBehavior.DESTROY)));
+
+    public static final Block COOKING_POT = registerBlock("cooking_pot",
+            new CookingPotBlock(AbstractBlock.Settings.create().nonOpaque()));
 
     private static Block registerBlockWithoutItem(String name, Block block) {
         return Registry.register(Registries.BLOCK, Identifier.of(ItaliansSpecialty.MOD_ID, name), block);

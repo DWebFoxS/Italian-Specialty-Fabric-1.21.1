@@ -1,0 +1,11 @@
+{
+  "type": "italianspecialty:cooking_pot",
+  "ingredients": [
+    {
+      "item": "italianspecialty:tomato"
+    }
+  ],
+  "result": {
+    "id": "italianspecialty:boiled_tomato"
+  }
+}

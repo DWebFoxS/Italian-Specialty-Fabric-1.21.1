@@ -1,8 +1,11 @@
 package net.dwebfoxs.italianspecialty;
 
 import net.dwebfoxs.italianspecialty.block.ItaSpBlocks;
+import net.dwebfoxs.italianspecialty.block.entity.ItaSpBlockEntities;
 import net.dwebfoxs.italianspecialty.item.ItaSpItemGroups;
 import net.dwebfoxs.italianspecialty.item.ItaSpItems;
+import net.dwebfoxs.italianspecialty.recipe.ItaSpRecipes;
+import net.dwebfoxs.italianspecialty.screen.ItaSpScreenHandlers;
 import net.dwebfoxs.italianspecialty.util.ItaSpCauldronSalting;
 import net.dwebfoxs.italianspecialty.util.ItaSpLootTableModifiers;
 import net.dwebfoxs.italianspecialty.world.gen.ItaSpWorldGeneration;
@@ -24,10 +27,14 @@ public class ItaliansSpecialty implements ModInitializer {
         ItaSpBlocks.registerItalianSpecialtyBlocks();
 
         ItaSpLootTableModifiers.modifyLootTables();
-
         ItaSpWorldGeneration.generateItaSpWorldGen();
 
         ItaSpCauldronSalting.registerCauldronSalting();
+
+        ItaSpBlockEntities.registerItaSpBlockEntities();
+
+        ItaSpScreenHandlers.registerScreenHandlers();
+        ItaSpRecipes.registerRecipes();
 
         CompostingChanceRegistry.INSTANCE.add(ItaSpItems.TOMATO, 0.75f);
         CompostingChanceRegistry.INSTANCE.add(ItaSpItems.TOMATO_SEEDS, 0.25f);

@@ -17,6 +17,8 @@ public class ItaSpItemGroups {
                     .displayName(Text.translatable("itemgroup.italianspecialty.italian_specialty_items"))
                     .entries((displayContext, entries) -> {
                         entries.add(ItaSpItems.TOMATO);
+                        entries.add(ItaSpItems.BOILED_TOMATO);
+                        entries.add(ItaSpItems.TOMATO_SOUP);
                         entries.add(ItaSpItems.TOMATO_SEEDS);
                         entries.add(ItaSpItems.SALT);
                         entries.add(ItaSpItems.ABOMASUM);
@@ -32,6 +34,7 @@ public class ItaSpItemGroups {
                     .entries((displayContext, entries) -> {
                         entries.add(ItaSpBlocks.SALT_ORE);
                         entries.add(ItaSpBlocks.SALT_BLOCK);
+                        entries.add(ItaSpBlocks.COOKING_POT);
                     }).build());
 
     public static void registerItalianSpecialtyItemGroups() {

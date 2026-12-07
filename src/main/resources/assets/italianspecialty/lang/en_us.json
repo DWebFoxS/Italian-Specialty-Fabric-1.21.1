@@ -1,5 +1,7 @@
 {
   "item.italianspecialty.tomato": "Tomato",
+  "item.italianspecialty.boiled_tomato": "Boiled Tomato",
+  "item.italianspecialty.tomato_soup": "Tomato Soup",
   "item.italianspecialty.tomato_seeds": "Tomato Seeds",
   "item.italianspecialty.salt": "Salt",
   "item.italianspecialty.abomasum": "Abomasum",
@@ -13,6 +15,8 @@
   "block.italianspecialty.dried_abomasum": "Dried Abomasum",
 
   "block.italianspecialty.tomato_crop": "Tomato Crop",
+
+  "block.italianspecialty.cooking_pot": "Cooking Pot",
 
   "itemgroup.italianspecialty.italian_specialty_items": "Italian Specialty Items",
   "itemgroup.italianspecialty.italian_specialty_blocks": "Italian Specialty Blocks"
