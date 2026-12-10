@@ -38,5 +38,8 @@ public class ItaliansSpecialty implements ModInitializer {
 
         CompostingChanceRegistry.INSTANCE.add(ItaSpItems.TOMATO, 0.75f);
         CompostingChanceRegistry.INSTANCE.add(ItaSpItems.TOMATO_SEEDS, 0.25f);
+        CompostingChanceRegistry.INSTANCE.add(ItaSpItems.CHILLI_PEPPER, 0.75f);
+        CompostingChanceRegistry.INSTANCE.add(ItaSpItems.CHILLI_PEPPER_SEEDS, 0.25f);
+        CompostingChanceRegistry.INSTANCE.add(ItaSpItems.BASIL_LEAF, 0.30f);
 	}
 }

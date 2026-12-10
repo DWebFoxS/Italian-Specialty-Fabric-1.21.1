@@ -1,10 +1,7 @@
 package net.dwebfoxs.italianspecialty.block;
 
 import net.dwebfoxs.italianspecialty.ItaliansSpecialty;
-import net.dwebfoxs.italianspecialty.block.custom.CookingPotBlock;
-import net.dwebfoxs.italianspecialty.block.custom.DriedAbomasumBlock;
-import net.dwebfoxs.italianspecialty.block.custom.SaltedAbomasumBlock;
-import net.dwebfoxs.italianspecialty.block.custom.TomatoCropBlock;
+import net.dwebfoxs.italianspecialty.block.custom.*;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
 import net.minecraft.block.piston.PistonBehavior;
@@ -27,6 +24,11 @@ public class ItaSpBlocks {
 
     public static final Block TOMATO_CROP = registerBlockWithoutItem("tomato_crop",
             new TomatoCropBlock(AbstractBlock.Settings.create().noCollision().ticksRandomly().breakInstantly().sounds(BlockSoundGroup.CROP).pistonBehavior(PistonBehavior.DESTROY)));
+    public static final Block CHILLI_PEPPER_CROP = registerBlockWithoutItem("chilli_pepper_crop",
+            new ChilliPepperCropBlock(AbstractBlock.Settings.create().noCollision().ticksRandomly().breakInstantly().sounds(BlockSoundGroup.CROP).pistonBehavior(PistonBehavior.DESTROY)));
+
+    public static final Block BASIL_CROP = registerBlockWithoutItem("basil_crop",
+            new BasilCropBlock(AbstractBlock.Settings.create().noCollision().ticksRandomly().breakInstantly().sounds(BlockSoundGroup.CROP).pistonBehavior(PistonBehavior.DESTROY)));
 
     public static final Block COOKING_POT = registerBlock("cooking_pot",
             new CookingPotBlock(AbstractBlock.Settings.create().nonOpaque()));

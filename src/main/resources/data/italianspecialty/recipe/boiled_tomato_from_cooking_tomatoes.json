@@ -3,9 +3,21 @@
   "ingredients": [
     {
       "item": "italianspecialty:tomato"
+    },
+    {
+      "item": "italianspecialty:tomato"
+    },
+    {
+      "item": "italianspecialty:tomato"
+    },
+    {
+      "item": "italianspecialty:salt"
     }
   ],
+  "container": {
+    "item": "minecraft:bowl"
+  },
   "result": {
-    "id": "italianspecialty:boiled_tomato"
+    "id": "italianspecialty:tomato_puree"
   }
 }

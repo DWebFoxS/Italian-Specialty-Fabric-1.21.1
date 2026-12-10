@@ -1,13 +1,17 @@
 {
   "item.italianspecialty.tomato": "Tomato",
-  "item.italianspecialty.boiled_tomato": "Boiled Tomato",
-  "item.italianspecialty.tomato_soup": "Tomato Soup",
+  "item.italianspecialty.chilli_pepper": "Chilli Pepper",
+  "item.italianspecialty.tomato_puree": "Tomato Puree",
   "item.italianspecialty.tomato_seeds": "Tomato Seeds",
+  "item.italianspecialty.chilli_pepper_seeds": "Chilli Pepper Seeds",
   "item.italianspecialty.salt": "Salt",
   "item.italianspecialty.abomasum": "Abomasum",
   "item.italianspecialty.salted_abomasum": "Salted Abomasum",
   "item.italianspecialty.dried_abomasum": "Dried Abomasum",
   "item.italianspecialty.bottled_rennet": "Bottled Rennet",
+  "item.italianspecialty.wheat_flour": "Wheat Flour",
+  "item.italianspecialty.raw_dough": "Raw Wheat Dough",
+  "item.italianspecialty.basil_leaf": "Basil Leaf",
 
   "block.italianspecialty.salt_ore": "Salt Ore",
   "block.italianspecialty.salt_block": "Block of Salt",
@@ -15,6 +19,8 @@
   "block.italianspecialty.dried_abomasum": "Dried Abomasum",
 
   "block.italianspecialty.tomato_crop": "Tomato Crop",
+  "block.italianspecialty.chilli_pepper_crop": "Chilli Pepper Crop",
+  "block.italianspecialty.basil_crop": "Basil Crop",
 
   "block.italianspecialty.cooking_pot": "Cooking Pot",
 

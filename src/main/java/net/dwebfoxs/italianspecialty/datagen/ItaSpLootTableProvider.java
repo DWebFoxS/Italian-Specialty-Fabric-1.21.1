@@ -1,6 +1,8 @@
 package net.dwebfoxs.italianspecialty.datagen;
 
 import net.dwebfoxs.italianspecialty.block.ItaSpBlocks;
+import net.dwebfoxs.italianspecialty.block.custom.BasilCropBlock;
+import net.dwebfoxs.italianspecialty.block.custom.ChilliPepperCropBlock;
 import net.dwebfoxs.italianspecialty.block.custom.TomatoCropBlock;
 import net.dwebfoxs.italianspecialty.item.ItaSpItems;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
@@ -38,10 +40,20 @@ public class ItaSpLootTableProvider extends FabricBlockLootTableProvider {
         BlockStatePropertyLootCondition.Builder builder2 = BlockStatePropertyLootCondition.builder(ItaSpBlocks.TOMATO_CROP)
                 .properties(StatePredicate.Builder.create().exactMatch(TomatoCropBlock.AGE, TomatoCropBlock.MAX_AGE));
         addDrop(ItaSpBlocks.TOMATO_CROP, applyExplosionDecay(ItaSpBlocks.TOMATO_CROP, LootTable.builder()
-                .pool(LootPool.builder()
-                        .with(ItemEntry.builder(ItaSpItems.TOMATO).conditionally(builder2)
+                .pool(LootPool.builder().with(ItemEntry.builder(ItaSpItems.TOMATO).conditionally(builder2)
                                 .apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(3.0f, 5.0f)))
                                 .alternatively(ItemEntry.builder(ItaSpItems.TOMATO_SEEDS))))));
+
+        BlockStatePropertyLootCondition.Builder basilCrop = BlockStatePropertyLootCondition.builder(ItaSpBlocks.BASIL_CROP)
+                .properties(StatePredicate.Builder.create().exactMatch(BasilCropBlock.AGE, BasilCropBlock.MAX_AGE));
+        addDrop(ItaSpBlocks.BASIL_CROP, applyExplosionDecay(ItaSpBlocks.BASIL_CROP, LootTable.builder()
+                .pool(LootPool.builder().with(ItemEntry.builder(ItaSpItems.BASIL_LEAF).conditionally(basilCrop)
+                                .apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(2.0f, 6.0f)))
+                                .alternatively(ItemEntry.builder(ItaSpItems.BASIL_LEAF))))));
+
+        BlockStatePropertyLootCondition.Builder chilliCrop = BlockStatePropertyLootCondition.builder(ItaSpBlocks.CHILLI_PEPPER_CROP)
+                .properties(StatePredicate.Builder.create().exactMatch(ChilliPepperCropBlock.AGE, ChilliPepperCropBlock.MAX_AGE));
+        this.addDrop(ItaSpBlocks.CHILLI_PEPPER_CROP, this.cropDrops(ItaSpBlocks.CHILLI_PEPPER_CROP, ItaSpItems.CHILLI_PEPPER, ItaSpItems.CHILLI_PEPPER_SEEDS, chilliCrop));
     }
 
     public LootTable.Builder multipleOreDrops(Block drop, Item item, float minDrops, float maxDrops) {

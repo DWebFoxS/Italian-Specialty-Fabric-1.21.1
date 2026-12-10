@@ -1,6 +1,8 @@
-// 1.21.1	2026-12-07T20:48:29.229275	Italians Specialty/Block Loot Tables
+// 1.21.1	2026-12-10T21:53:13.7198643	Italians Specialty/Block Loot Tables
 63f4a182dedf74466cb6495ce08b701423053e9e data\italianspecialty\loot_table\blocks\salt_ore.json
 e9c21fccf7570d58c017bf96d01c0e38edaf04c9 data\italianspecialty\loot_table\blocks\tomato_crop.json
 1f19b8aed9487907fd74909ff2948584ecfb1695 data\italianspecialty\loot_table\blocks\salt_block.json
+82818df9e9d25c055d36af32330442f316dca8ad data\italianspecialty\loot_table\blocks\chilli_pepper_crop.json
+fdb3b318607da5e3179c478b181daa53f150324a data\italianspecialty\loot_table\blocks\basil_crop.json
 506d2e11652e9e20b3c731bebcd271388f7e1177 data\italianspecialty\loot_table\blocks\dried_abomasum.json
 54f846576663af744512f13b8ca72df9cf1fd2df data\italianspecialty\loot_table\blocks\salted_abomasum.json

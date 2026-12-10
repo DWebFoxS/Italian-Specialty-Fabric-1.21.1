@@ -38,17 +38,13 @@ public class CookingPotBlockEntity extends BlockEntity implements ExtendedScreen
     private final DefaultedList<ItemStack> inventory = DefaultedList.ofSize(8, ItemStack.EMPTY);
 
     private static final int INPUT_SLOT0 = 0;
-    private static final int INPUT_SLOT1 = 1;
-    private static final int INPUT_SLOT2 = 2;
-    private static final int INPUT_SLOT3 = 3;
-    private static final int INPUT_SLOT4 = 4;
     private static final int INPUT_SLOT5 = 5;
     private static final int INPUT_SLOT_EXTRA = 6;
     private static final int OUTPUT_SLOT = 7;
 
     protected final PropertyDelegate propertyDelegate;
-    private int progress = 0;
-    private int maxProgress = 72;
+    private int cookTime = 0;
+    private int maxcookTime = 200;
     private boolean canCook = false;
 
     public void setCanCook(boolean value) {
@@ -62,8 +58,8 @@ public class CookingPotBlockEntity extends BlockEntity implements ExtendedScreen
             @Override
             public int get(int index) {
                 return switch (index) {
-                    case 0 -> CookingPotBlockEntity.this.progress;
-                    case 1 -> CookingPotBlockEntity.this.maxProgress;
+                    case 0 -> CookingPotBlockEntity.this.cookTime;
+                    case 1 -> CookingPotBlockEntity.this.maxcookTime;
                     default -> 0;
                 };
             }
@@ -71,8 +67,8 @@ public class CookingPotBlockEntity extends BlockEntity implements ExtendedScreen
             @Override
             public void set(int index, int value) {
                 switch (index) {
-                    case 0 -> CookingPotBlockEntity.this.progress = value;
-                    case 1 -> CookingPotBlockEntity.this.maxProgress = value;
+                    case 0 -> CookingPotBlockEntity.this.cookTime = value;
+                    case 1 -> CookingPotBlockEntity.this.maxcookTime = value;
                 }
             }
 
@@ -110,23 +106,23 @@ public class CookingPotBlockEntity extends BlockEntity implements ExtendedScreen
     protected void writeNbt(NbtCompound nbt, RegistryWrapper.WrapperLookup registryLookup) {
         super.writeNbt(nbt, registryLookup);
         Inventories.writeNbt(nbt, inventory, registryLookup);
-        nbt.putInt("cooking_pot.progress", progress);
-        nbt.putInt("cooking_pot.max_progress", maxProgress);
+        nbt.putInt("cooking_pot.progress", cookTime);
+        nbt.putInt("cooking_pot.max_progress", maxcookTime);
         nbt.putBoolean("CanCook", canCook);
     }
 
     @Override
     protected void readNbt(NbtCompound nbt, RegistryWrapper.WrapperLookup registryLookup) {
         Inventories.readNbt(nbt, inventory, registryLookup);
-        progress = nbt.getInt("cooking_pot.progress");
-        maxProgress = nbt.getInt("cooking_pot.max_progress");
+        cookTime = nbt.getInt("cooking_pot.progress");
+        maxcookTime = nbt.getInt("cooking_pot.max_progress");
         canCook = nbt.getBoolean("CanCook");
         super.readNbt(nbt, registryLookup);
     }
 
     public void tick(World world, BlockPos pos, BlockState state) {
         if (!canCook) {
-            if (progress != 0) {
+            if (cookTime != 0) {
                 resetProgress();
                 markDirty(world, pos, state);
             }
@@ -139,15 +135,15 @@ public class CookingPotBlockEntity extends BlockEntity implements ExtendedScreen
                 craftItem();
                 resetProgress();
             }
-        } else if (progress != 0) {
+        } else if (cookTime != 0) {
             resetProgress();
             markDirty(world, pos, state);
         }
     }
 
     private void resetProgress() {
-        this.progress = 0;
-        this.maxProgress = 72;
+        this.cookTime = 0;
+        this.maxcookTime = 200;
     }
 
     private void craftItem() {
@@ -168,11 +164,11 @@ public class CookingPotBlockEntity extends BlockEntity implements ExtendedScreen
     }
 
     private boolean hasCraftingFinished() {
-        return this.progress >= this.maxProgress;
+        return this.cookTime >= this.maxcookTime;
     }
 
     private void increaseCraftingProgress() {
-        this.progress++;
+        this.cookTime++;
     }
 
     private boolean hasRecipe() {
