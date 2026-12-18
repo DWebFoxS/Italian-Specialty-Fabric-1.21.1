@@ -2,11 +2,12 @@ package net.dwebfoxs.italianspecialty.block;
 
 import net.dwebfoxs.italianspecialty.ItaliansSpecialty;
 import net.dwebfoxs.italianspecialty.block.custom.*;
-import net.minecraft.block.AbstractBlock;
-import net.minecraft.block.Block;
+import net.dwebfoxs.italianspecialty.world.tree.ItaSpSaplingGenerators;
+import net.minecraft.block.*;
 import net.minecraft.block.piston.PistonBehavior;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
+import net.minecraft.item.Items;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.sound.BlockSoundGroup;
@@ -29,9 +30,40 @@ public class ItaSpBlocks {
 
     public static final Block BASIL_CROP = registerBlockWithoutItem("basil_crop",
             new BasilCropBlock(AbstractBlock.Settings.create().noCollision().ticksRandomly().breakInstantly().sounds(BlockSoundGroup.CROP).pistonBehavior(PistonBehavior.DESTROY)));
+    public static final Block WILD_BASIL = registerBlock("wild_basil",
+            new WildBasilBlock(AbstractBlock.Settings.copy(Blocks.SHORT_GRASS)));
 
     public static final Block COOKING_POT = registerBlock("cooking_pot",
             new CookingPotBlock(AbstractBlock.Settings.create().nonOpaque()));
+
+    public static final Block OLIVE_LOG = registerBlock("olive_log",
+            new PillarBlock(AbstractBlock.Settings.copy(Blocks.OAK_LOG)));
+    public static final Block OLIVE_WOOD = registerBlock("olive_wood",
+            new PillarBlock(AbstractBlock.Settings.copy(Blocks.OAK_WOOD)));
+    public static final Block STRIPPED_OLIVE_LOG = registerBlock("stripped_olive_log",
+            new PillarBlock(AbstractBlock.Settings.copy(Blocks.STRIPPED_OAK_LOG)));
+    public static final Block STRIPPED_OLIVE_WOOD = registerBlock("stripped_olive_wood",
+            new PillarBlock(AbstractBlock.Settings.copy(Blocks.STRIPPED_OAK_WOOD)));
+
+    public static final Block OLIVE_PLANKS = registerBlock("olive_planks",
+            new Block(AbstractBlock.Settings.copy(Blocks.OAK_PLANKS)));
+    public static final Block OLIVE_LEAVES = registerBlock("olive_leaves",
+            new LeavesBlock(AbstractBlock.Settings.copy(Blocks.OAK_LEAVES)));
+
+    public static final Block OLIVE_SAPLING = registerBlock("olive_sapling",
+            new SaplingBlock(ItaSpSaplingGenerators.OLIVE, AbstractBlock.Settings.copy(Blocks.OAK_SAPLING)));
+
+    public static final Block OLIVE_OIL_BOTTLE = registerBlock("olive_oil_bottle",
+            new OliveOilBottleBlock(AbstractBlock.Settings.create().strength(0.1f).sounds(BlockSoundGroup.GLASS).nonOpaque().pistonBehavior(PistonBehavior.DESTROY)),
+            new Item.Settings().maxCount(16).recipeRemainder(Items.GLASS_BOTTLE));
+
+    public static final Block RAW_PIZZA_DOUGH = registerBlock("raw_pizza_dough",
+            new RawPizzaDoughBlock(AbstractBlock.Settings.create().nonOpaque().strength(0.1f).sounds(BlockSoundGroup.WOOL)));
+    public static final Block RAW_PIZZA_BASE = registerBlock("raw_pizza_base",
+            new RawPizzaBaseBlock(AbstractBlock.Settings.create().nonOpaque().strength(0.5f).sounds(BlockSoundGroup.WOOL)));
+
+    public static final Block CUTTING_BOARD = registerBlock("cutting_board",
+            new CuttingBoardBlock(AbstractBlock.Settings.copy(Blocks.DARK_OAK_PLANKS).nonOpaque()));
 
     private static Block registerBlockWithoutItem(String name, Block block) {
         return Registry.register(Registries.BLOCK, Identifier.of(ItaliansSpecialty.MOD_ID, name), block);
@@ -39,6 +71,12 @@ public class ItaSpBlocks {
 
     private static Block registerBlock(String name, Block block) {
         registerBlockItem(name, block);
+        return Registry.register(Registries.BLOCK, Identifier.of(ItaliansSpecialty.MOD_ID, name), block);
+    }
+
+    private static Block registerBlock(String name, Block block, Item.Settings itemSettings) {
+        Registry.register(Registries.ITEM, Identifier.of(ItaliansSpecialty.MOD_ID, name),
+                new BlockItem(block, itemSettings));
         return Registry.register(Registries.BLOCK, Identifier.of(ItaliansSpecialty.MOD_ID, name), block);
     }
 

@@ -1,5 +1,6 @@
 package net.dwebfoxs.italianspecialty.block.entity.custom;
 
+import net.dwebfoxs.italianspecialty.block.custom.CookingPotBlock;
 import net.dwebfoxs.italianspecialty.block.entity.ImplementedInventory;
 import net.dwebfoxs.italianspecialty.block.entity.ItaSpBlockEntities;
 import net.dwebfoxs.italianspecialty.item.ItaSpItems;
@@ -9,6 +10,7 @@ import net.dwebfoxs.italianspecialty.recipe.ItaSpRecipes;
 import net.dwebfoxs.italianspecialty.screen.custom.CookingPotScreenHandler;
 import net.fabricmc.fabric.api.screenhandler.v1.ExtendedScreenHandlerFactory;
 import net.minecraft.block.BlockState;
+import net.minecraft.block.CampfireBlock;
 import net.minecraft.block.entity.BlockEntity;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.entity.player.PlayerInventory;
@@ -21,6 +23,7 @@ import net.minecraft.network.packet.Packet;
 import net.minecraft.network.packet.s2c.play.BlockEntityUpdateS2CPacket;
 import net.minecraft.recipe.RecipeEntry;
 import net.minecraft.registry.RegistryWrapper;
+import net.minecraft.registry.tag.BlockTags;
 import net.minecraft.screen.PropertyDelegate;
 import net.minecraft.screen.ScreenHandler;
 import net.minecraft.server.network.ServerPlayerEntity;
@@ -79,7 +82,10 @@ public class CookingPotBlockEntity extends BlockEntity implements ExtendedScreen
         };
     }
 
-
+    private boolean hasHeat(World world, BlockPos pos) {
+        BlockState below = world.getBlockState(pos.down());
+        return below.isIn(BlockTags.CAMPFIRES) && below.get(CampfireBlock.LIT);
+    }
 
     @Override
     public BlockPos getScreenOpeningData(ServerPlayerEntity player) {
@@ -121,14 +127,7 @@ public class CookingPotBlockEntity extends BlockEntity implements ExtendedScreen
     }
 
     public void tick(World world, BlockPos pos, BlockState state) {
-        if (!canCook) {
-            if (cookTime != 0) {
-                resetProgress();
-                markDirty(world, pos, state);
-            }
-            return;
-        }
-        if (hasRecipe()) {
+        if (state.get(CookingPotBlock.CAN_COOK) && hasRecipe() && hasHeat(world, pos)) {
             increaseCraftingProgress();
             markDirty(world, pos, state);
             if (hasCraftingFinished()) {

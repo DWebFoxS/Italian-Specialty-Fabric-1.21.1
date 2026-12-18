@@ -12,12 +12,15 @@
     },
     {
       "item": "italianspecialty:salt"
+    },
+    {
+      "item": "italianspecialty:basil_leaf"
     }
   ],
   "container": {
     "item": "minecraft:bowl"
   },
   "result": {
-    "id": "italianspecialty:tomato_puree"
+    "id": "italianspecialty:tomato_sauce"
   }
 }

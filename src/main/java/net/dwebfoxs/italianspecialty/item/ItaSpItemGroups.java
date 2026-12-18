@@ -17,18 +17,27 @@ public class ItaSpItemGroups {
                     .displayName(Text.translatable("itemgroup.italianspecialty.italian_specialty_items"))
                     .entries((displayContext, entries) -> {
                         entries.add(ItaSpItems.TOMATO);
-                        entries.add(ItaSpItems.CHILLI_PEPPER);
-                        entries.add(ItaSpItems.TOMATO_PUREE);
                         entries.add(ItaSpItems.TOMATO_SEEDS);
+                        entries.add(ItaSpItems.TOMATO_SAUCE);
+                        entries.add(ItaSpItems.CHILLI_PEPPER);
                         entries.add(ItaSpItems.CHILLI_PEPPER_SEEDS);
                         entries.add(ItaSpItems.SALT);
                         entries.add(ItaSpItems.ABOMASUM);
                         entries.add(ItaSpBlocks.SALTED_ABOMASUM);
                         entries.add(ItaSpBlocks.DRIED_ABOMASUM);
                         entries.add(ItaSpItems.BOTTLED_RENNET);
+                        entries.add(ItaSpItems.WHEAT_GRAINS);
                         entries.add(ItaSpItems.WHEAT_FLOUR);
-                        entries.add(ItaSpItems.RAW_DOUGH);
+                        entries.add(ItaSpBlocks.RAW_PIZZA_DOUGH);
                         entries.add(ItaSpItems.BASIL_LEAF);
+                        entries.add(ItaSpItems.ROLLING_PIN);
+                        entries.add(ItaSpItems.OLIVES);
+                        entries.add(ItaSpBlocks.OLIVE_OIL_BOTTLE);
+                        entries.add(ItaSpItems.YEAST_CUBE);
+                        entries.add(ItaSpItems.CURD_BUCKET);
+                        entries.add(ItaSpItems.MOZZARELLA);
+                        entries.add(ItaSpItems.MOZZARELLA_SLICE);
+                        entries.add(ItaSpItems.IRON_KNIFE);
                     }).build());
 
     public static final ItemGroup ITALIAN_SPECIALTY_BLOCKS_GROUP = Registry.register(Registries.ITEM_GROUP,
@@ -39,6 +48,16 @@ public class ItaSpItemGroups {
                         entries.add(ItaSpBlocks.SALT_ORE);
                         entries.add(ItaSpBlocks.SALT_BLOCK);
                         entries.add(ItaSpBlocks.COOKING_POT);
+                        entries.add(ItaSpBlocks.WILD_BASIL);
+                        entries.add(ItaSpBlocks.OLIVE_LOG);
+                        entries.add(ItaSpBlocks.OLIVE_WOOD);
+                        entries.add(ItaSpBlocks.STRIPPED_OLIVE_LOG);
+                        entries.add(ItaSpBlocks.STRIPPED_OLIVE_WOOD);
+                        entries.add(ItaSpBlocks.OLIVE_PLANKS);
+                        entries.add(ItaSpBlocks.OLIVE_LEAVES);
+                        entries.add(ItaSpBlocks.OLIVE_SAPLING);
+                        entries.add(ItaSpBlocks.RAW_PIZZA_BASE);
+                        entries.add(ItaSpBlocks.CUTTING_BOARD);
                     }).build());
 
     public static void registerItalianSpecialtyItemGroups() {

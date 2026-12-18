@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:glass_bottle"
+    },
+    "O": {
+      "item": "italianspecialty:olives"
+    }
+  },
+  "pattern": [
+    "OO ",
+    "OB ",
+    "   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "italianspecialty:olive_oil_bottle"
+  }
+}

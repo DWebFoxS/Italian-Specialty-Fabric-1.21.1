@@ -8,4 +8,6 @@ public class ItaSpFoodComponents {
     public static final FoodComponent TOMATO = new FoodComponent.Builder().nutrition(3).saturationModifier(0.6f).build();
     public static final FoodComponent CHILLY_PEPPER = new FoodComponent.Builder().nutrition(2).saturationModifier(0.3f)
             .statusEffect(new StatusEffectInstance(StatusEffects.SPEED, 60), 0.50f).build();
+    public static final FoodComponent MOZZARELLA = new FoodComponent.Builder().nutrition(5).saturationModifier(0.5f).build();
+    public static final FoodComponent MOZZARELLA_SLICE = new FoodComponent.Builder().nutrition(2).saturationModifier(0.3f).build();
 }

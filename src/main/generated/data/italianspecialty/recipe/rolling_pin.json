@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "minecraft:oak_fence"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "  S",
+    " F ",
+    "S  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "italianspecialty:rolling_pin"
+  }
+}

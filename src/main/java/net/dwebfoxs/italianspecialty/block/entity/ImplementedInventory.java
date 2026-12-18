@@ -199,7 +199,7 @@ public interface ImplementedInventory extends SidedInventory {
      */
     @Override
     default void clear() {
-        getItems().clear();
+        getItems().replaceAll(stack -> ItemStack.EMPTY);
     }
 
     @Override

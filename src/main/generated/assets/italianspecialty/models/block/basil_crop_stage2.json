@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:block/crop",
+  "parent": "minecraft:block/cross",
   "textures": {
-    "crop": "italianspecialty:block/basil_crop_stage2"
+    "cross": "italianspecialty:block/basil_crop_stage2"
   }
 }

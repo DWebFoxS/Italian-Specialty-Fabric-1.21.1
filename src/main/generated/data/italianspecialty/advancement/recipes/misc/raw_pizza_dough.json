@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "italianspecialty:raw_pizza_dough"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_yeast_cube": {
+      "conditions": {
+        "items": [
+          {
+            "items": "italianspecialty:yeast_cube"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_yeast_cube"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "italianspecialty:raw_pizza_dough"
+    ]
+  }
+}

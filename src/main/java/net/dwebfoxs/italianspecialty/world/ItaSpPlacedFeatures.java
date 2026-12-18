@@ -8,13 +8,14 @@ import net.minecraft.registry.entry.RegistryEntry;
 import net.minecraft.util.Identifier;
 import net.minecraft.world.gen.YOffset;
 import net.minecraft.world.gen.feature.*;
-import net.minecraft.world.gen.placementmodifier.HeightRangePlacementModifier;
-import net.minecraft.world.gen.placementmodifier.PlacementModifier;
+import net.minecraft.world.gen.placementmodifier.*;
 
 import java.util.List;
 
 public class ItaSpPlacedFeatures {
     public static final RegistryKey<PlacedFeature> SALT_ORE_PLACED_KEY = registerKey("salt_ore_placed");
+
+    public static final RegistryKey<PlacedFeature> WILD_BASIL_PLACED_KEY = registerKey("wild_basil_placed");
 
     public static void bootstrap(Registerable<PlacedFeature> context) {
         var configuredFeatures = context.getRegistryLookup(RegistryKeys.CONFIGURED_FEATURE);
@@ -22,6 +23,9 @@ public class ItaSpPlacedFeatures {
         register(context, SALT_ORE_PLACED_KEY, configuredFeatures.getOrThrow(ItaSpConfiguredFeatures.SALT_ORE_KEY),
                 ItaSpOrePlacement.modifiersWithCount(15,
                         HeightRangePlacementModifier.trapezoid(YOffset.fixed(5), YOffset.fixed(100))));
+
+        register(context, WILD_BASIL_PLACED_KEY, configuredFeatures.getOrThrow(ItaSpConfiguredFeatures.WILD_BASIL_KEY),
+                RarityFilterPlacementModifier.of(28), SquarePlacementModifier.of(), PlacedFeatures.MOTION_BLOCKING_HEIGHTMAP, BiomePlacementModifier.of());
     }
 
     public static RegistryKey<PlacedFeature> registerKey(String name) {

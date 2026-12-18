@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "italianspecialty:block/cutting_board",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "italianspecialty:block/cutting_board"
+    },
+    "facing=south": {
+      "model": "italianspecialty:block/cutting_board",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "italianspecialty:block/cutting_board",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "italianspecialty:cutting",
+  "input": {
+    "item": "italianspecialty:mozzarella"
+  },
+  "output": {
+    "id": "italianspecialty:mozzarella_slice"
+  },
+  "output_count": 3
+}

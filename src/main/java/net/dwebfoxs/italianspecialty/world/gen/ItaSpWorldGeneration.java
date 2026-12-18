@@ -4,5 +4,6 @@ public class ItaSpWorldGeneration {
     public static void generateItaSpWorldGen() {
         ItaSpOreGeneration.generateOres();
 
+        ItaSpVegetationGeneration.generateVegetation();
     }
 }

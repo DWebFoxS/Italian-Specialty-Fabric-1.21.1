@@ -22,5 +22,15 @@ public class ItaSpBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         getOrCreateTagBuilder(BlockTags.NEEDS_STONE_TOOL)
                 .add(ItaSpBlocks.SALT_ORE)
                 .add(ItaSpBlocks.SALT_BLOCK);
+
+        getOrCreateTagBuilder(BlockTags.LOGS_THAT_BURN)
+                .add(ItaSpBlocks.OLIVE_LOG)
+                .add(ItaSpBlocks.OLIVE_WOOD)
+                .add(ItaSpBlocks.STRIPPED_OLIVE_LOG)
+                .add(ItaSpBlocks.STRIPPED_OLIVE_WOOD);
+
+        getOrCreateTagBuilder(BlockTags.PLANKS).add(ItaSpBlocks.OLIVE_PLANKS);
+        getOrCreateTagBuilder(BlockTags.LEAVES).add(ItaSpBlocks.OLIVE_LEAVES);
+        getOrCreateTagBuilder(BlockTags.HOE_MINEABLE).add(ItaSpBlocks.OLIVE_LEAVES);
     }
 }

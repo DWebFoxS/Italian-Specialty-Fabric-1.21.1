@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "italianspecialty:wheat_flour"
+    },
+    "S": {
+      "item": "italianspecialty:salt"
+    },
+    "W": {
+      "item": "minecraft:water_bucket"
+    },
+    "Y": {
+      "item": "italianspecialty:yeast_cube"
+    }
+  },
+  "pattern": [
+    "FFS",
+    "YW ",
+    "   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "italianspecialty:raw_pizza_dough"
+  }
+}

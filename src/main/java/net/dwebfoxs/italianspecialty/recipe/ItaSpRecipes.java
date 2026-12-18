@@ -19,6 +19,23 @@ public class ItaSpRecipes {
                 }
             });
 
+    public static final RecipeSerializer<CuttingRecipe> CUTTING_SERIALIZER = Registry.register(
+            Registries.RECIPE_SERIALIZER,
+            Identifier.of(ItaliansSpecialty.MOD_ID, "cutting"),
+            new CuttingRecipe.Serializer()
+    );
+
+    public static final RecipeType<CuttingRecipe> CUTTING_TYPE = Registry.register(
+            Registries.RECIPE_TYPE,
+            Identifier.of(ItaliansSpecialty.MOD_ID, "cutting"),
+            new RecipeType<>() {
+                @Override
+                public String toString() {
+                    return "cutting";
+                }
+            }
+    );
+
     public static void registerRecipes() {
         ItaliansSpecialty.LOGGER.info("Registering recipes for " + ItaliansSpecialty.MOD_ID);
     }

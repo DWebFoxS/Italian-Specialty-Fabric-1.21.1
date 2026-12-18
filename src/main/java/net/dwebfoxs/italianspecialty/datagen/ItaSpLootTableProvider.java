@@ -14,10 +14,12 @@ import net.minecraft.item.Item;
 import net.minecraft.loot.LootPool;
 import net.minecraft.loot.LootTable;
 import net.minecraft.loot.condition.BlockStatePropertyLootCondition;
+import net.minecraft.loot.condition.TableBonusLootCondition;
 import net.minecraft.loot.entry.ItemEntry;
 import net.minecraft.loot.entry.LeafEntry;
 import net.minecraft.loot.function.ApplyBonusLootFunction;
 import net.minecraft.loot.function.SetCountLootFunction;
+import net.minecraft.loot.provider.number.ConstantLootNumberProvider;
 import net.minecraft.loot.provider.number.UniformLootNumberProvider;
 import net.minecraft.predicate.StatePredicate;
 import net.minecraft.registry.RegistryKeys;
@@ -32,6 +34,7 @@ public class ItaSpLootTableProvider extends FabricBlockLootTableProvider {
 
     @Override
     public void generate() {
+
         addDrop(ItaSpBlocks.SALT_ORE, multipleOreDrops(ItaSpBlocks.SALT_ORE, ItaSpItems.SALT, 3, 5));
         addDrop(ItaSpBlocks.SALT_BLOCK);
         addDrop(ItaSpBlocks.SALTED_ABOMASUM);
@@ -54,6 +57,22 @@ public class ItaSpLootTableProvider extends FabricBlockLootTableProvider {
         BlockStatePropertyLootCondition.Builder chilliCrop = BlockStatePropertyLootCondition.builder(ItaSpBlocks.CHILLI_PEPPER_CROP)
                 .properties(StatePredicate.Builder.create().exactMatch(ChilliPepperCropBlock.AGE, ChilliPepperCropBlock.MAX_AGE));
         this.addDrop(ItaSpBlocks.CHILLI_PEPPER_CROP, this.cropDrops(ItaSpBlocks.CHILLI_PEPPER_CROP, ItaSpItems.CHILLI_PEPPER, ItaSpItems.CHILLI_PEPPER_SEEDS, chilliCrop));
+
+        this.addDrop(ItaSpBlocks.WILD_BASIL, block -> this.applyExplosionDecay(block, LootTable.builder().pool(LootPool.builder()
+                .with(ItemEntry.builder(ItaSpItems.BASIL_LEAF))
+                .apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(2.0F, 6.0F))))));
+
+        addDrop(ItaSpBlocks.OLIVE_LOG);
+        addDrop(ItaSpBlocks.OLIVE_WOOD);
+        addDrop(ItaSpBlocks.STRIPPED_OLIVE_LOG);
+        addDrop(ItaSpBlocks.STRIPPED_OLIVE_WOOD);
+        addDrop(ItaSpBlocks.OLIVE_PLANKS);
+        addDrop(ItaSpBlocks.OLIVE_SAPLING);
+        addDrop(ItaSpBlocks.OLIVE_LEAVES, oliveLeavesDrops(ItaSpBlocks.OLIVE_LEAVES, ItaSpBlocks.OLIVE_SAPLING, 1, 3, 0.05f, 0.0625f, 0.083333336f, 0.1f));
+
+        addDrop(ItaSpBlocks.OLIVE_OIL_BOTTLE);
+        addDrop(ItaSpBlocks.RAW_PIZZA_DOUGH);
+        addDrop(ItaSpBlocks.RAW_PIZZA_BASE, shulkerBoxDrops(ItaSpBlocks.RAW_PIZZA_BASE));
     }
 
     public LootTable.Builder multipleOreDrops(Block drop, Item item, float minDrops, float maxDrops) {
@@ -61,5 +80,16 @@ public class ItaSpLootTableProvider extends FabricBlockLootTableProvider {
         return this.dropsWithSilkTouch(drop, this.applyExplosionDecay(drop, ((LeafEntry.Builder<?>)
                 ItemEntry.builder(item).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(minDrops, maxDrops))))
                 .apply(ApplyBonusLootFunction.oreDrops(impl.getOrThrow(Enchantments.FORTUNE)))));
+    }
+
+    public LootTable.Builder oliveLeavesDrops(Block leaves, Block sapling, float minDrops, float maxDrops, float... saplingChance) {
+        RegistryWrapper.Impl<Enchantment> impl = this.registryLookup.getWrapperOrThrow(RegistryKeys.ENCHANTMENT);
+        return this.leavesDrops(leaves, sapling, saplingChance)
+                .pool(LootPool.builder()
+                        .rolls(ConstantLootNumberProvider.create(1.0F))
+                        .conditionally(this.createWithoutShearsOrSilkTouchCondition())
+                        .with(((LeafEntry.Builder<?>) this.addSurvivesExplosionCondition(leaves,
+                                ItemEntry.builder(ItaSpItems.OLIVES).apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(minDrops, maxDrops)))))
+                                .conditionally(TableBonusLootCondition.builder(impl.getOrThrow(Enchantments.FORTUNE), 0.05F, 0.0625F, 0.08333334F, 0.1F))));
     }
 }

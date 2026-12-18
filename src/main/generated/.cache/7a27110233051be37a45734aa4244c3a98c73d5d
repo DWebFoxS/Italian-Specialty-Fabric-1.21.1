@@ -1,3 +1,7 @@
-// 1.21.1	2026-12-10T21:53:13.7188671	Italians Specialty/Tags for minecraft:block
+// 1.21.1	2026-12-18T21:55:49.5154235	Italians Specialty/Tags for minecraft:block
+de72452ee7c494d24421e107f01e4fd7ec7fbc76 data\minecraft\tags\block\leaves.json
+55f8f70b9d65eb256af67381785d3a55ef08ec8f data\minecraft\tags\block\logs_that_burn.json
+de72452ee7c494d24421e107f01e4fd7ec7fbc76 data\minecraft\tags\block\mineable\hoe.json
 2cc3c77190bee7d294f0d44586f3d839bb074d89 data\minecraft\tags\block\needs_stone_tool.json
 2cc3c77190bee7d294f0d44586f3d839bb074d89 data\minecraft\tags\block\mineable\pickaxe.json
+a3edf03208d68487dc6ea1ac15b35bcc7c09007f data\minecraft\tags\block\planks.json

@@ -10,6 +10,7 @@ import net.minecraft.block.entity.BlockEntityType;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.ItemPlacementContext;
 import net.minecraft.item.ItemStack;
+import net.minecraft.registry.tag.BlockTags;
 import net.minecraft.screen.NamedScreenHandlerFactory;
 import net.minecraft.state.StateManager;
 import net.minecraft.state.property.BooleanProperty;
@@ -22,6 +23,7 @@ import net.minecraft.util.shape.VoxelShape;
 import net.minecraft.util.shape.VoxelShapes;
 import net.minecraft.world.BlockView;
 import net.minecraft.world.World;
+import net.minecraft.world.WorldAccess;
 import org.jetbrains.annotations.Nullable;
 
 public class CookingPotBlock extends BlockWithEntity implements BlockEntityProvider {
@@ -30,26 +32,39 @@ public class CookingPotBlock extends BlockWithEntity implements BlockEntityProvi
     private static final VoxelShape SHAPE = VoxelShapes.union(
             Block.createCuboidShape(3, 0, 3, 13, 1, 13),
             Block.createCuboidShape(3, 1, 3, 13, 9, 13),
-            Block.createCuboidShape(2, 7, 2, 14, 9, 14)
-    );
+            Block.createCuboidShape(2, 7, 2, 14, 9, 14));
     public static final BooleanProperty CAN_COOK = BooleanProperty.of("can_cook");
+    public static final BooleanProperty TRAY = BooleanProperty.of("tray");
 
     public CookingPotBlock(Settings settings) {
         super(settings);
         setDefaultState(getStateManager().getDefaultState()
                 .with(FACING, Direction.NORTH)
-                .with(CAN_COOK, false));
+                .with(CAN_COOK, false)
+                .with(TRAY, false));
     }
 
     @Override
     protected void appendProperties(StateManager.Builder<Block, BlockState> builder) {
-        builder.add(FACING, CAN_COOK);
+        builder.add(FACING, CAN_COOK, TRAY);
     }
 
     @Override
     public BlockState getPlacementState(ItemPlacementContext ctx) {
-        return getDefaultState().with(FACING, ctx.getHorizontalPlayerFacing().getOpposite())
-                .with(CAN_COOK, false);
+        boolean onCampfire = ctx.getWorld().getBlockState(ctx.getBlockPos().down()).isIn(BlockTags.CAMPFIRES);
+        return getDefaultState()
+                .with(FACING, ctx.getHorizontalPlayerFacing().getOpposite())
+                .with(CAN_COOK, false)
+                .with(TRAY, onCampfire);
+    }
+
+    @Override
+    protected BlockState getStateForNeighborUpdate(BlockState state, Direction direction, BlockState neighborState,
+                                                   WorldAccess world, BlockPos pos, BlockPos neighborPos) {
+        if (direction == Direction.DOWN) {
+            return state.with(TRAY, neighborState.isIn(BlockTags.CAMPFIRES));
+        }
+        return super.getStateForNeighborUpdate(state, direction, neighborState, world, pos, neighborPos);
     }
 
     @Override

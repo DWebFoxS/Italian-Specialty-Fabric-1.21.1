@@ -1,13 +1,15 @@
 {
-  "variants": {
-    "facing=north,can_cook=false": { "model": "italianspecialty:block/cooking_pot_off" },
-    "facing=south,can_cook=false": { "model": "italianspecialty:block/cooking_pot_off", "y": 180 },
-    "facing=west,can_cook=false":  { "model": "italianspecialty:block/cooking_pot_off", "y": 270 },
-    "facing=east,can_cook=false":  { "model": "italianspecialty:block/cooking_pot_off", "y": 90 },
+  "multipart": [
+    { "when": { "facing": "north", "can_cook": "false" }, "apply": { "model": "italianspecialty:block/cooking_pot_off" } },
+    { "when": { "facing": "east",  "can_cook": "false" }, "apply": { "model": "italianspecialty:block/cooking_pot_off", "y": 90 } },
+    { "when": { "facing": "south", "can_cook": "false" }, "apply": { "model": "italianspecialty:block/cooking_pot_off", "y": 180 } },
+    { "when": { "facing": "west",  "can_cook": "false" }, "apply": { "model": "italianspecialty:block/cooking_pot_off", "y": 270 } },
 
-    "facing=north,can_cook=true":  { "model": "italianspecialty:block/cooking_pot_on" },
-    "facing=south,can_cook=true":  { "model": "italianspecialty:block/cooking_pot_on", "y": 180 },
-    "facing=west,can_cook=true":   { "model": "italianspecialty:block/cooking_pot_on", "y": 270 },
-    "facing=east,can_cook=true":   { "model": "italianspecialty:block/cooking_pot_on", "y": 90 }
-  }
+    { "when": { "facing": "north", "can_cook": "true" }, "apply": { "model": "italianspecialty:block/cooking_pot_on" } },
+    { "when": { "facing": "east",  "can_cook": "true" }, "apply": { "model": "italianspecialty:block/cooking_pot_on", "y": 90 } },
+    { "when": { "facing": "south", "can_cook": "true" }, "apply": { "model": "italianspecialty:block/cooking_pot_on", "y": 180 } },
+    { "when": { "facing": "west",  "can_cook": "true" }, "apply": { "model": "italianspecialty:block/cooking_pot_on", "y": 270 } },
+
+    { "when": { "tray": "true" }, "apply": { "model": "italianspecialty:block/cooking_pot_tray" } }
+  ]
 }

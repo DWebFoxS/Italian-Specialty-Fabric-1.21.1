@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "italianspecialty:curd_bucket"
+    },
+    "C": {
+      "item": "minecraft:white_carpet"
+    }
+  },
+  "pattern": [
+    " B ",
+    " C ",
+    "   "
+  ],
+  "result": {
+    "count": 4,
+    "id": "italianspecialty:mozzarella"
+  }
+}

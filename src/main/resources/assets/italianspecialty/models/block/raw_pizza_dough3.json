@@ -1,0 +1,33 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"0": "italianspecialty:block/raw_pizza_dough",
+		"particle": "italianspecialty:block/raw_pizza_dough"
+	},
+	"elements": [
+		{
+			"from": [2, 0, 2],
+			"to": [14, 2, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 0, 7]},
+			"faces": {
+				"north": {"uv": [5, 4.25, 8, 4.75], "texture": "#0"},
+				"east": {"uv": [2, 4.25, 5, 4.75], "texture": "#0"},
+				"south": {"uv": [11, 4.25, 14, 4.75], "texture": "#0"},
+				"west": {"uv": [8, 4.25, 11, 4.75], "texture": "#0"},
+				"up": {"uv": [8, 4.25, 5, 1.25], "texture": "#0"},
+				"down": {"uv": [11, 1.25, 8, 4.25], "texture": "#0"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "dough",
+			"origin": [8, 8, 8],
+			"scope": 0,
+			"color": 0,
+			"children": [0]
+		}
+	]
+}

@@ -1,0 +1,47 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"0": "italianspecialty:block/raw_pizza_dough",
+		"particle": "italianspecialty:block/raw_pizza_dough"
+	},
+	"elements": [
+		{
+			"from": [4, 0, 4],
+			"to": [12, 5, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 0, 7]},
+			"faces": {
+				"north": {"uv": [5.5, 4.25, 7.5, 5.5], "texture": "#0"},
+				"east": {"uv": [3.5, 4.25, 5.5, 5.5], "texture": "#0"},
+				"south": {"uv": [9.5, 4.25, 11.5, 5.5], "texture": "#0"},
+				"west": {"uv": [7.5, 4.25, 9.5, 5.5], "texture": "#0"},
+				"up": {"uv": [7.5, 3.75, 5.5, 1.75], "texture": "#0"},
+				"down": {"uv": [9.5, 1.75, 7.5, 3.75], "texture": "#0"}
+			}
+		},
+		{
+			"from": [5, 5, 5],
+			"to": [11, 6, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 5, 7]},
+			"faces": {
+				"north": {"uv": [5.75, 3.5, 7.25, 3.75], "texture": "#0"},
+				"east": {"uv": [4.25, 3.5, 5.75, 3.75], "texture": "#0"},
+				"south": {"uv": [8.75, 3.5, 10.25, 3.75], "texture": "#0"},
+				"west": {"uv": [7.25, 3.5, 8.75, 3.75], "texture": "#0"},
+				"up": {"uv": [7.25, 3.5, 5.75, 2], "texture": "#0"},
+				"down": {"uv": [8.75, 2, 7.25, 3.5], "texture": "#0"}
+			}
+		}
+	],
+	"display": {},
+	"groups": [
+		{
+			"name": "dough",
+			"origin": [8, 8, 8],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1]
+		}
+	]
+}

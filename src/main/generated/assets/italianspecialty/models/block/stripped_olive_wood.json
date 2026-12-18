@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "italianspecialty:block/stripped_olive_log",
+    "side": "italianspecialty:block/stripped_olive_log"
+  }
+}

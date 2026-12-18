@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    {
+      "tag": "italianspecialty:transformable_blocks_to_planks"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "italianspecialty:olive_planks"
+  }
+}
