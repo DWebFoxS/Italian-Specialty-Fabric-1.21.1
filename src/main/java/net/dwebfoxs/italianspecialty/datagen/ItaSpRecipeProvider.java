@@ -100,6 +100,23 @@ public class ItaSpRecipeProvider extends FabricRecipeProvider {
                 .criterion(hasItem(Items.STICK), conditionsFromTag(ItemTags.PLANKS))
                 .offerTo(exporter);
 
+        ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, ItaSpItems.IRON_KNIFE)
+                .pattern("   ")
+                .pattern(" I ")
+                .pattern("S  ")
+                .input('S', Items.STICK)
+                .input('I', Items.IRON_INGOT)
+                .criterion(hasItem(Items.IRON_INGOT), conditionsFromItem(Items.IRON_INGOT))
+                .offerTo(exporter);
+        ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, ItaSpItems.PIZZA_CUTTER)
+                .pattern(" II")
+                .pattern(" SI")
+                .pattern("S  ")
+                .input('S', Items.STICK)
+                .input('I', Items.IRON_INGOT)
+                .criterion(hasItem(Items.IRON_INGOT), conditionsFromItem(Items.IRON_INGOT))
+                .offerTo(exporter);
+
         offer2x2CompactingRecipe(exporter, RecipeCategory.MISC, ItaSpItems.WHEAT_GRAINS, Items.WHEAT);
         offerStonecuttingRecipe(exporter, RecipeCategory.MISC, ItaSpItems.WHEAT_FLOUR, ItaSpItems.WHEAT_GRAINS);
     }

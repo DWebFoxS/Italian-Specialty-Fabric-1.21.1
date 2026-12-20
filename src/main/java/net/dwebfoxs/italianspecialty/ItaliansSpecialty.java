@@ -6,6 +6,7 @@ import net.dwebfoxs.italianspecialty.item.ItaSpItemGroups;
 import net.dwebfoxs.italianspecialty.item.ItaSpItems;
 import net.dwebfoxs.italianspecialty.recipe.ItaSpRecipes;
 import net.dwebfoxs.italianspecialty.screen.ItaSpScreenHandlers;
+import net.dwebfoxs.italianspecialty.stats.ItaSpStats;
 import net.dwebfoxs.italianspecialty.util.ItaSpCauldronSalting;
 import net.dwebfoxs.italianspecialty.util.ItaSpLootTableModifiers;
 import net.dwebfoxs.italianspecialty.world.gen.ItaSpWorldGeneration;
@@ -43,6 +44,7 @@ public class ItaliansSpecialty implements ModInitializer {
 
         ItaSpScreenHandlers.registerScreenHandlers();
         ItaSpRecipes.registerRecipes();
+        ItaSpStats.registerStats();
 
         CompostingChanceRegistry.INSTANCE.add(ItaSpItems.TOMATO, 0.75f);
         CompostingChanceRegistry.INSTANCE.add(ItaSpItems.TOMATO_SEEDS, 0.25f);

@@ -72,7 +72,7 @@ public class ItaSpLootTableProvider extends FabricBlockLootTableProvider {
 
         addDrop(ItaSpBlocks.OLIVE_OIL_BOTTLE);
         addDrop(ItaSpBlocks.RAW_PIZZA_DOUGH);
-        addDrop(ItaSpBlocks.RAW_PIZZA_BASE, shulkerBoxDrops(ItaSpBlocks.RAW_PIZZA_BASE));
+        addDrop(ItaSpBlocks.RAW_PIZZA, shulkerBoxDrops(ItaSpBlocks.RAW_PIZZA));
     }
 
     public LootTable.Builder multipleOreDrops(Block drop, Item item, float minDrops, float maxDrops) {

@@ -4,7 +4,7 @@ import net.dwebfoxs.italianspecialty.ItaliansSpecialty;
 import net.dwebfoxs.italianspecialty.block.ItaSpBlocks;
 import net.dwebfoxs.italianspecialty.block.entity.custom.CookingPotBlockEntity;
 import net.dwebfoxs.italianspecialty.block.entity.custom.CuttingBoardBlockEntity;
-import net.dwebfoxs.italianspecialty.block.entity.custom.RawPizzaBaseBlockEntity;
+import net.dwebfoxs.italianspecialty.block.entity.custom.RawPizzaBlockEntity;
 import net.minecraft.block.entity.BlockEntityType;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
@@ -15,9 +15,9 @@ public class ItaSpBlockEntities {
             Registry.register(Registries.BLOCK_ENTITY_TYPE, Identifier.of(ItaliansSpecialty.MOD_ID, "cooking_pot_be"),
                     BlockEntityType.Builder.create(CookingPotBlockEntity::new, ItaSpBlocks.COOKING_POT).build(null));
 
-    public static final BlockEntityType<RawPizzaBaseBlockEntity> RAW_PIZZA_BASE_BE =
-            Registry.register(Registries.BLOCK_ENTITY_TYPE, Identifier.of(ItaliansSpecialty.MOD_ID, "raw_pizza_base_be"),
-                    BlockEntityType.Builder.create(RawPizzaBaseBlockEntity::new, ItaSpBlocks.RAW_PIZZA_BASE).build(null));
+    public static final BlockEntityType<RawPizzaBlockEntity> RAW_PIZZA_BE =
+            Registry.register(Registries.BLOCK_ENTITY_TYPE, Identifier.of(ItaliansSpecialty.MOD_ID, "raw_pizza_be"),
+                    BlockEntityType.Builder.create(RawPizzaBlockEntity::new, ItaSpBlocks.RAW_PIZZA).build(null));
 
     public static final BlockEntityType<CuttingBoardBlockEntity> CUTTING_BOARD_BE =
             Registry.register(Registries.BLOCK_ENTITY_TYPE, Identifier.of(ItaliansSpecialty.MOD_ID, "cutting_board_be"),

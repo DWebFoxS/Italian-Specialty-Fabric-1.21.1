@@ -89,7 +89,8 @@ public class RawPizzaDoughBlock extends Block {
             if (!world.isClient) {
                 int currentStage = state.get(STAGE);
                 if (currentStage >= 2) {
-                    world.setBlockState(pos, ItaSpBlocks.RAW_PIZZA_BASE.getDefaultState(), Block.NOTIFY_ALL);
+                    world.setBlockState(pos, ItaSpBlocks.RAW_PIZZA.getDefaultState()
+                            .with(RawPizzaBlock.FACING, state.get(FACING)), Block.NOTIFY_ALL);
                 } else {
                     world.setBlockState(pos, state.with(STAGE, currentStage + 1), Block.NOTIFY_ALL);
                 }

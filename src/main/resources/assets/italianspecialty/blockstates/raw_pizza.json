@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "facing=north,sauce=false": { "model": "italianspecialty:block/raw_pizza" },
+    "facing=east,sauce=false":  { "model": "italianspecialty:block/raw_pizza", "y": 90 },
+    "facing=south,sauce=false": { "model": "italianspecialty:block/raw_pizza", "y": 180 },
+    "facing=west,sauce=false":  { "model": "italianspecialty:block/raw_pizza", "y": 270 },
+
+    "facing=north,sauce=true":  { "model": "italianspecialty:block/raw_pizza_sauce" },
+    "facing=east,sauce=true":   { "model": "italianspecialty:block/raw_pizza_sauce", "y": 90 },
+    "facing=south,sauce=true":  { "model": "italianspecialty:block/raw_pizza_sauce", "y": 180 },
+    "facing=west,sauce=true":   { "model": "italianspecialty:block/raw_pizza_sauce", "y": 270 }
+  }
+}

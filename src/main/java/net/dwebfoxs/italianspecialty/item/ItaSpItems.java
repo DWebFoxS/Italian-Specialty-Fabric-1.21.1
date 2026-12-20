@@ -3,6 +3,7 @@ package net.dwebfoxs.italianspecialty.item;
 import net.dwebfoxs.italianspecialty.ItaliansSpecialty;
 import net.dwebfoxs.italianspecialty.block.ItaSpBlocks;
 import net.dwebfoxs.italianspecialty.item.custom.KnifeItem;
+import net.dwebfoxs.italianspecialty.item.custom.PizzaCutterItem;
 import net.minecraft.item.AliasedBlockItem;
 import net.minecraft.item.Item;
 import net.minecraft.item.Items;
@@ -40,7 +41,11 @@ public class ItaSpItems {
     public static final Item MOZZARELLA_SLICE = registerItem("mozzarella_slice", new Item(new Item.Settings().food(ItaSpFoodComponents.MOZZARELLA_SLICE)));
 
     public static final Item IRON_KNIFE = registerItem("iron_knife",
-            new KnifeItem(new Item.Settings().maxCount(1).maxDamage(526)));
+            new KnifeItem(new Item.Settings().maxCount(1).maxDamage(226)));
+    public static final Item PIZZA_CUTTER = registerItem("pizza_cutter",
+            new PizzaCutterItem(new Item.Settings().maxCount(1).maxDamage(232)));
+
+    public static final Item MARGHERITA_SLICE = registerItem("margherita_slice", new Item(new Item.Settings().food(ItaSpFoodComponents.MARGHERITA_SLICE)));
 
     private static Item registerItem(String name, Item item){
         return Registry.register(Registries.ITEM, Identifier.of(ItaliansSpecialty.MOD_ID, name), item);

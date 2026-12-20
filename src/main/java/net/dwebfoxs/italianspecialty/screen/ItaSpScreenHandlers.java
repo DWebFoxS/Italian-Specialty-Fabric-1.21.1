@@ -2,7 +2,7 @@ package net.dwebfoxs.italianspecialty.screen;
 
 import net.dwebfoxs.italianspecialty.ItaliansSpecialty;
 import net.dwebfoxs.italianspecialty.screen.custom.CookingPotScreenHandler;
-import net.dwebfoxs.italianspecialty.screen.custom.RawPizzaBaseScreenHandler;
+import net.dwebfoxs.italianspecialty.screen.custom.RawPizzaScreenHandler;
 import net.fabricmc.fabric.api.screenhandler.v1.ExtendedScreenHandlerType;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
@@ -15,9 +15,9 @@ public class ItaSpScreenHandlers {
             Registry.register(Registries.SCREEN_HANDLER, Identifier.of(ItaliansSpecialty.MOD_ID, "cooking_pot_screen_handler"),
                     new ExtendedScreenHandlerType<>(CookingPotScreenHandler::new, BlockPos.PACKET_CODEC));
 
-    public static final ScreenHandlerType<RawPizzaBaseScreenHandler> RAW_PIZZA_BASE_SCREEN_HANDLER =
+    public static final ScreenHandlerType<RawPizzaScreenHandler> RAW_PIZZA_BASE_SCREEN_HANDLER =
             Registry.register(Registries.SCREEN_HANDLER, Identifier.of(ItaliansSpecialty.MOD_ID, "raw_pizza_base_screen_handler"),
-                    new ExtendedScreenHandlerType<>(RawPizzaBaseScreenHandler::new, BlockPos.PACKET_CODEC));
+                    new ExtendedScreenHandlerType<>(RawPizzaScreenHandler::new, BlockPos.PACKET_CODEC));
 
     public static void registerScreenHandlers() {
         ItaliansSpecialty.LOGGER.info("Registering Screen Handlers for " + ItaliansSpecialty.MOD_ID);

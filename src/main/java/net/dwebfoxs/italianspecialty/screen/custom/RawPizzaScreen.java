@@ -9,11 +9,11 @@ import net.minecraft.entity.player.PlayerInventory;
 import net.minecraft.text.Text;
 import net.minecraft.util.Identifier;
 
-public class RawPizzaBaseScreen extends HandledScreen<RawPizzaBaseScreenHandler> {
+public class RawPizzaScreen extends HandledScreen<RawPizzaScreenHandler> {
     public static final Identifier GUI_TEXTURE =
-            Identifier.of(ItaliansSpecialty.MOD_ID, "textures/gui/raw_pizza_base/raw_pizza_base_gui.png");
+            Identifier.of(ItaliansSpecialty.MOD_ID, "textures/gui/raw_pizza/raw_pizza_gui.png");
 
-    public RawPizzaBaseScreen(RawPizzaBaseScreenHandler handler, PlayerInventory inventory, Text title) {
+    public RawPizzaScreen(RawPizzaScreenHandler handler, PlayerInventory inventory, Text title) {
         super(handler, inventory, title);
     }
 

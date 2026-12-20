@@ -38,6 +38,8 @@ public class ItaSpItemGroups {
                         entries.add(ItaSpItems.MOZZARELLA);
                         entries.add(ItaSpItems.MOZZARELLA_SLICE);
                         entries.add(ItaSpItems.IRON_KNIFE);
+                        entries.add(ItaSpItems.PIZZA_CUTTER);
+                        entries.add(ItaSpItems.MARGHERITA_SLICE);
                     }).build());
 
     public static final ItemGroup ITALIAN_SPECIALTY_BLOCKS_GROUP = Registry.register(Registries.ITEM_GROUP,
@@ -56,8 +58,9 @@ public class ItaSpItemGroups {
                         entries.add(ItaSpBlocks.OLIVE_PLANKS);
                         entries.add(ItaSpBlocks.OLIVE_LEAVES);
                         entries.add(ItaSpBlocks.OLIVE_SAPLING);
-                        entries.add(ItaSpBlocks.RAW_PIZZA_BASE);
                         entries.add(ItaSpBlocks.CUTTING_BOARD);
+                        entries.add(ItaSpBlocks.RAW_PIZZA);
+                        entries.add(ItaSpBlocks.MARGHERITA);
                     }).build());
 
     public static void registerItalianSpecialtyItemGroups() {

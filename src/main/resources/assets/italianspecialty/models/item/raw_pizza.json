@@ -1,0 +1,9 @@
+{
+  "parent": "italianspecialty:block/raw_pizza",
+  "overrides": [
+    {
+      "predicate": { "italianspecialty:sauce": 1 },
+      "model": "italianspecialty:block/raw_pizza_sauce"
+    }
+  ]
+}

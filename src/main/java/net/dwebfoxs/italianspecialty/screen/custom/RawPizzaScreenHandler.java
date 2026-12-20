@@ -1,5 +1,6 @@
 package net.dwebfoxs.italianspecialty.screen.custom;
 
+import net.dwebfoxs.italianspecialty.item.ItaSpItems;
 import net.dwebfoxs.italianspecialty.screen.ItaSpScreenHandlers;
 import net.minecraft.block.entity.BlockEntity;
 import net.minecraft.entity.player.PlayerEntity;
@@ -10,25 +11,29 @@ import net.minecraft.screen.ScreenHandler;
 import net.minecraft.screen.slot.Slot;
 import net.minecraft.util.math.BlockPos;
 
-public class RawPizzaBaseScreenHandler extends ScreenHandler {
+import java.util.function.Predicate;
+
+public class RawPizzaScreenHandler extends ScreenHandler {
     private final Inventory inventory;
 
-    public RawPizzaBaseScreenHandler(int syncId, PlayerInventory playerInventory, BlockPos pos) {
+    public RawPizzaScreenHandler(int syncId, PlayerInventory playerInventory, BlockPos pos) {
         this(syncId, playerInventory, playerInventory.player.getWorld().getBlockEntity(pos));
     }
 
-    public RawPizzaBaseScreenHandler(int syncId, PlayerInventory playerInventory, BlockEntity blockEntity) {
+    public RawPizzaScreenHandler(int syncId, PlayerInventory playerInventory, BlockEntity blockEntity) {
         super(ItaSpScreenHandlers.RAW_PIZZA_BASE_SCREEN_HANDLER, syncId);
-        this.inventory = ((Inventory) blockEntity);
+        this.inventory = (Inventory) blockEntity;
+        checkSize(inventory, 9);
 
-        this.addSlot(new Slot(inventory, 0, 80, 14));
-        this.addSlot(new Slot(inventory, 1, 98, 17));
-        this.addSlot(new Slot(inventory, 2, 101, 35));
-        this.addSlot(new Slot(inventory, 3, 98, 53));
-        this.addSlot(new Slot(inventory, 4, 80, 56));
-        this.addSlot(new Slot(inventory, 5, 62, 53));
-        this.addSlot(new Slot(inventory, 6, 59, 35));
-        this.addSlot(new Slot(inventory, 7, 62, 17));
+        Predicate<ItemStack> isSauce = stack -> stack.isOf(ItaSpItems.TOMATO_SAUCE);
+        Predicate<ItemStack> notSauce = isSauce.negate();
+
+        int[][] ring = {{80, 14}, {98, 17}, {101, 35}, {98, 53}, {80, 56}, {62, 53}, {59, 35}, {62, 17}};
+        for (int i = 0; i < ring.length; i++) {
+            this.addSlot(new FilteredSlot(inventory, i, ring[i][0], ring[i][1], notSauce));
+        }
+
+        this.addSlot(new FilteredSlot(inventory, 8, 80, 35, isSauce));
 
         addPlayerInventory(playerInventory);
         addPlayerHotbar(playerInventory);
@@ -48,7 +53,6 @@ public class RawPizzaBaseScreenHandler extends ScreenHandler {
             } else if (!this.insertItem(originalStack, 0, this.inventory.size(), false)) {
                 return ItemStack.EMPTY;
             }
-
             if (originalStack.isEmpty()) {
                 slot.setStack(ItemStack.EMPTY);
             } else {

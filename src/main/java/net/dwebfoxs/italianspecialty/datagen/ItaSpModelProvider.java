@@ -1,16 +1,16 @@
 package net.dwebfoxs.italianspecialty.datagen;
 
+import net.dwebfoxs.italianspecialty.ItaliansSpecialty;
 import net.dwebfoxs.italianspecialty.block.ItaSpBlocks;
 import net.dwebfoxs.italianspecialty.block.custom.BasilCropBlock;
 import net.dwebfoxs.italianspecialty.block.custom.ChilliPepperCropBlock;
+import net.dwebfoxs.italianspecialty.block.custom.MargheritaBlock;
 import net.dwebfoxs.italianspecialty.block.custom.TomatoCropBlock;
 import net.dwebfoxs.italianspecialty.item.ItaSpItems;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricModelProvider;
-import net.minecraft.data.client.BlockStateModelGenerator;
-import net.minecraft.data.client.ItemModelGenerator;
-import net.minecraft.data.client.Models;
-import net.minecraft.data.client.TexturedModel;
+import net.minecraft.data.client.*;
+import net.minecraft.util.Identifier;
 
 public class ItaSpModelProvider extends FabricModelProvider {
     public ItaSpModelProvider(FabricDataOutput output) {
@@ -19,6 +19,13 @@ public class ItaSpModelProvider extends FabricModelProvider {
 
     @Override
     public void generateBlockStateModels(BlockStateModelGenerator blockStateModelGenerator) {
+        BlockStateVariantMap.SingleProperty<Integer> bitesModels =
+                BlockStateVariantMap.create(MargheritaBlock.BITES);
+        for (int i = 0; i < MargheritaBlock.MAX_BITES; i++) {
+            bitesModels.register(i, BlockStateVariant.create()
+                    .put(VariantSettings.MODEL, Identifier.of(ItaliansSpecialty.MOD_ID, "block/margherita_" + i)));
+        }
+
         blockStateModelGenerator.registerSimpleCubeAll(ItaSpBlocks.SALT_BLOCK);
         blockStateModelGenerator.registerSimpleCubeAll(ItaSpBlocks.SALT_ORE);
 
@@ -39,6 +46,9 @@ public class ItaSpModelProvider extends FabricModelProvider {
 
         blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ItaSpBlocks.OLIVE_OIL_BOTTLE);
         blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ItaSpBlocks.CUTTING_BOARD);
+
+        blockStateModelGenerator.blockStateCollector.accept(VariantsBlockStateSupplier.create(ItaSpBlocks.MARGHERITA).coordinate(bitesModels).coordinate(BlockStateModelGenerator.createNorthDefaultHorizontalRotationStates()));
+        blockStateModelGenerator.registerParentedItemModel(ItaSpBlocks.MARGHERITA, Identifier.of(ItaliansSpecialty.MOD_ID, "block/margherita_0"));
     }
 
     @Override
@@ -63,7 +73,9 @@ public class ItaSpModelProvider extends FabricModelProvider {
         itemModelGenerator.register(ItaSpItems.CURD_BUCKET, Models.GENERATED);
         itemModelGenerator.register(ItaSpItems.MOZZARELLA, Models.GENERATED);
         itemModelGenerator.register(ItaSpItems.MOZZARELLA_SLICE, Models.GENERATED);
+        itemModelGenerator.register(ItaSpItems.MARGHERITA_SLICE, Models.GENERATED);
 
         itemModelGenerator.register(ItaSpItems.IRON_KNIFE, Models.HANDHELD);
+        itemModelGenerator.register(ItaSpItems.PIZZA_CUTTER, Models.HANDHELD);
     }
 }

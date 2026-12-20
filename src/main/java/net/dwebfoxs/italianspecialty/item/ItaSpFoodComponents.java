@@ -10,4 +10,6 @@ public class ItaSpFoodComponents {
             .statusEffect(new StatusEffectInstance(StatusEffects.SPEED, 60), 0.50f).build();
     public static final FoodComponent MOZZARELLA = new FoodComponent.Builder().nutrition(5).saturationModifier(0.5f).build();
     public static final FoodComponent MOZZARELLA_SLICE = new FoodComponent.Builder().nutrition(2).saturationModifier(0.3f).build();
+
+    public static final FoodComponent MARGHERITA_SLICE = new FoodComponent.Builder().nutrition(6).saturationModifier(0.5f).build();
 }
