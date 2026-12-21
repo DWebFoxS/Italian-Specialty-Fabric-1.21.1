@@ -1,8 +1,5 @@
 package net.dwebfoxs.italianspecialty.block.entity.renderer;
 
-import net.dwebfoxs.italianspecialty.block.custom.CuttingBoardBlock;
-import net.dwebfoxs.italianspecialty.block.entity.custom.CookingPotBlockEntity;
-import net.dwebfoxs.italianspecialty.block.entity.custom.CuttingBoardBlockEntity;
 import net.dwebfoxs.italianspecialty.block.entity.custom.RawPizzaBlockEntity;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.render.OverlayTexture;

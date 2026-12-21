@@ -61,6 +61,7 @@ public class ItaSpItemGroups {
                         entries.add(ItaSpBlocks.CUTTING_BOARD);
                         entries.add(ItaSpBlocks.RAW_PIZZA);
                         entries.add(ItaSpBlocks.MARGHERITA);
+                        entries.add(ItaSpBlocks.WOOD_FIRED_OVEN);
                     }).build());
 
     public static void registerItalianSpecialtyItemGroups() {

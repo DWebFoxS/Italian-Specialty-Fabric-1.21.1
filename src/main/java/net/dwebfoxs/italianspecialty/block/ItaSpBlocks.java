@@ -60,12 +60,16 @@ public class ItaSpBlocks {
     public static final Block RAW_PIZZA_DOUGH = registerBlock("raw_pizza_dough",
             new RawPizzaDoughBlock(AbstractBlock.Settings.create().nonOpaque().strength(0.1f).sounds(BlockSoundGroup.WOOL)));
     public static final Block RAW_PIZZA = registerBlock("raw_pizza",
-            new RawPizzaBlock(AbstractBlock.Settings.create().nonOpaque().strength(0.5f).sounds(BlockSoundGroup.WOOL)));
+            new RawPizzaBlock(AbstractBlock.Settings.create().nonOpaque().strength(0.5f).sounds(BlockSoundGroup.WOOL)),
+            new Item.Settings().maxCount(1));
     public static final Block MARGHERITA = registerBlock("margherita",
-            new MargheritaBlock(AbstractBlock.Settings.create().nonOpaque().strength(0.5f).sounds(BlockSoundGroup.WOOL)));
+            new MargheritaBlock(AbstractBlock.Settings.create().nonOpaque().strength(0.5f).sounds(BlockSoundGroup.WOOL)),
+            new Item.Settings().maxCount(1));
 
     public static final Block CUTTING_BOARD = registerBlock("cutting_board",
             new CuttingBoardBlock(AbstractBlock.Settings.copy(Blocks.DARK_OAK_PLANKS).nonOpaque()));
+    public static final Block WOOD_FIRED_OVEN = registerBlock("wood_fired_oven",
+            new WoodFiredOvenBlock(AbstractBlock.Settings.create().nonOpaque()));
 
     private static Block registerBlockWithoutItem(String name, Block block) {
         return Registry.register(Registries.BLOCK, Identifier.of(ItaliansSpecialty.MOD_ID, name), block);

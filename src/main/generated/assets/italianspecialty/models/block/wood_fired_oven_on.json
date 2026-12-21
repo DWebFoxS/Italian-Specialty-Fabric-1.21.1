@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "bottom": "italianspecialty:block/wood_fired_oven_bottom",
+    "front": "italianspecialty:block/wood_fired_oven_front_on",
+    "side": "italianspecialty:block/wood_fired_oven_side",
+    "top": "italianspecialty:block/wood_fired_oven_top"
+  }
+}

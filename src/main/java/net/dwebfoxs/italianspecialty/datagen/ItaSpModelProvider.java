@@ -9,6 +9,7 @@ import net.dwebfoxs.italianspecialty.block.custom.TomatoCropBlock;
 import net.dwebfoxs.italianspecialty.item.ItaSpItems;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricModelProvider;
+import net.minecraft.block.Blocks;
 import net.minecraft.data.client.*;
 import net.minecraft.util.Identifier;
 
@@ -49,6 +50,8 @@ public class ItaSpModelProvider extends FabricModelProvider {
 
         blockStateModelGenerator.blockStateCollector.accept(VariantsBlockStateSupplier.create(ItaSpBlocks.MARGHERITA).coordinate(bitesModels).coordinate(BlockStateModelGenerator.createNorthDefaultHorizontalRotationStates()));
         blockStateModelGenerator.registerParentedItemModel(ItaSpBlocks.MARGHERITA, Identifier.of(ItaliansSpecialty.MOD_ID, "block/margherita_0"));
+
+        blockStateModelGenerator.registerCooker(ItaSpBlocks.WOOD_FIRED_OVEN, TexturedModel.ORIENTABLE_WITH_BOTTOM);
     }
 
     @Override

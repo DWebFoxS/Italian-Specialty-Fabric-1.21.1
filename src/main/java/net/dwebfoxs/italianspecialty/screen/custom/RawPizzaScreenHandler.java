@@ -21,7 +21,7 @@ public class RawPizzaScreenHandler extends ScreenHandler {
     }
 
     public RawPizzaScreenHandler(int syncId, PlayerInventory playerInventory, BlockEntity blockEntity) {
-        super(ItaSpScreenHandlers.RAW_PIZZA_BASE_SCREEN_HANDLER, syncId);
+        super(ItaSpScreenHandlers.RAW_PIZZA_SCREEN_HANDLER, syncId);
         this.inventory = (Inventory) blockEntity;
         checkSize(inventory, 9);
 
@@ -32,7 +32,6 @@ public class RawPizzaScreenHandler extends ScreenHandler {
         for (int i = 0; i < ring.length; i++) {
             this.addSlot(new FilteredSlot(inventory, i, ring[i][0], ring[i][1], notSauce));
         }
-
         this.addSlot(new FilteredSlot(inventory, 8, 80, 35, isSauce));
 
         addPlayerInventory(playerInventory);

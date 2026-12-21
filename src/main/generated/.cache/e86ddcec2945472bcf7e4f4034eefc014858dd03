@@ -1,7 +1,7 @@
-// 1.21.1	2026-12-20T18:01:24.6325347	Italians Specialty/Block Loot Tables
+// 1.21.1	2026-12-21T18:13:23.5344514	Italians Specialty/Block Loot Tables
 63f4a182dedf74466cb6495ce08b701423053e9e data\italianspecialty\loot_table\blocks\salt_ore.json
-c8edf20d77f0de5c9ab780e508285cabccd79a22 data\italianspecialty\loot_table\blocks\olive_sapling.json
 e9c21fccf7570d58c017bf96d01c0e38edaf04c9 data\italianspecialty\loot_table\blocks\tomato_crop.json
+c8edf20d77f0de5c9ab780e508285cabccd79a22 data\italianspecialty\loot_table\blocks\olive_sapling.json
 331fe0e417742f01a21c6eb41ef371f4b4199488 data\italianspecialty\loot_table\blocks\stripped_olive_log.json
 0e8da5270e3abfc2bc9fe18377a599f96b2e8252 data\italianspecialty\loot_table\blocks\raw_pizza.json
 1f19b8aed9487907fd74909ff2948584ecfb1695 data\italianspecialty\loot_table\blocks\salt_block.json

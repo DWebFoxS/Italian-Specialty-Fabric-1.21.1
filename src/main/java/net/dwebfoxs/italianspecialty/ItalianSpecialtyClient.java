@@ -9,6 +9,7 @@ import net.dwebfoxs.italianspecialty.item.ItaSpItems;
 import net.dwebfoxs.italianspecialty.screen.ItaSpScreenHandlers;
 import net.dwebfoxs.italianspecialty.screen.custom.CookingPotScreen;
 import net.dwebfoxs.italianspecialty.screen.custom.RawPizzaScreen;
+import net.dwebfoxs.italianspecialty.screen.custom.WoodFiredOvenScreen;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.blockrenderlayer.v1.BlockRenderLayerMap;
 import net.minecraft.client.gui.screen.ingame.HandledScreens;
@@ -37,7 +38,8 @@ public class ItalianSpecialtyClient implements ClientModInitializer {
         BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.COOKING_POT, RenderLayer.getCutout());
 
         HandledScreens.register(ItaSpScreenHandlers.COOKING_POT_SCREEN_HANDLER, CookingPotScreen::new);
-        HandledScreens.register(ItaSpScreenHandlers.RAW_PIZZA_BASE_SCREEN_HANDLER, RawPizzaScreen::new);
+        HandledScreens.register(ItaSpScreenHandlers.RAW_PIZZA_SCREEN_HANDLER, RawPizzaScreen::new);
+        HandledScreens.register(ItaSpScreenHandlers.WOOD_FIRED_OVEN_SCREEN_HANDLER, WoodFiredOvenScreen::new);
 
         BlockEntityRendererFactories.register(ItaSpBlockEntities.COOKING_POT_BE, CookingPotBlockRenderer::new);
         BlockEntityRendererFactories.register(ItaSpBlockEntities.CUTTING_BOARD_BE, CuttingBoardBlockRenderer::new);
