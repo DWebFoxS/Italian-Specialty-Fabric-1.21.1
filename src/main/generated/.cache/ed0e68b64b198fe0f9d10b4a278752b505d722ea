@@ -1,4 +1,7 @@
-// 1.21.1	2026-12-21T18:13:23.5454211	Italians Specialty/Tags for minecraft:item
+// 1.21.1	2026-12-22T20:52:01.6251659	Italians Specialty/Tags for minecraft:item
+9c5346647fd18004cb5802273791f22a7c231742 data\minecraft\tags\item\enchantable\durability.json
 55f8f70b9d65eb256af67381785d3a55ef08ec8f data\italianspecialty\tags\item\transformable_blocks_to_planks.json
 a3edf03208d68487dc6ea1ac15b35bcc7c09007f data\minecraft\tags\item\planks.json
+7ba5ea8f00e9dfb122df8d4d621d06cee2a2b92f data\italianspecialty\tags\item\knives.json
 55f8f70b9d65eb256af67381785d3a55ef08ec8f data\minecraft\tags\item\logs_that_burn.json
+9c5346647fd18004cb5802273791f22a7c231742 data\minecraft\tags\item\enchantable\fire_aspect.json

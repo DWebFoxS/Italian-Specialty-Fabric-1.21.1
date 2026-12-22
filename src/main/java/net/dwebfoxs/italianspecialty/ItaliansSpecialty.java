@@ -2,8 +2,11 @@ package net.dwebfoxs.italianspecialty;
 
 import net.dwebfoxs.italianspecialty.block.ItaSpBlocks;
 import net.dwebfoxs.italianspecialty.block.entity.ItaSpBlockEntities;
+import net.dwebfoxs.italianspecialty.effect.ItaSpEffects;
+import net.dwebfoxs.italianspecialty.enchantment.ItaSpEnchantmentEffects;
 import net.dwebfoxs.italianspecialty.item.ItaSpItemGroups;
 import net.dwebfoxs.italianspecialty.item.ItaSpItems;
+import net.dwebfoxs.italianspecialty.particle.ItaSpParticles;
 import net.dwebfoxs.italianspecialty.recipe.ItaSpRecipes;
 import net.dwebfoxs.italianspecialty.screen.ItaSpScreenHandlers;
 import net.dwebfoxs.italianspecialty.stats.ItaSpStats;
@@ -34,6 +37,10 @@ public class ItaliansSpecialty implements ModInitializer {
 
         ItaSpItems.registerItalianSpecialtyItems();
         ItaSpBlocks.registerItalianSpecialtyBlocks();
+
+        ItaSpEffects.registerEffects();
+        ItaSpParticles.registerParticles();
+        ItaSpEnchantmentEffects.registerEnchantmentEffects();
 
         ItaSpLootTableModifiers.modifyLootTables();
         ItaSpWorldGeneration.generateItaSpWorldGen();
@@ -66,6 +73,10 @@ public class ItaliansSpecialty implements ModInitializer {
             factories.add((entity, random) -> new TradeOffer(
                     new TradedItem(Items.EMERALD, 2),
                     new ItemStack(ItaSpItems.YEAST_CUBE, 3), 5, 2, 0.04f));
+
+            factories.add((entity, random) -> new TradeOffer(
+                    new TradedItem(Items.EMERALD, 9),
+                    new ItemStack(ItaSpItems.ABOMASUM, 1), 10, 5, 0.2f));
         });
 	}
 }

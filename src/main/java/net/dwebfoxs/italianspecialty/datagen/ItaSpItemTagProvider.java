@@ -1,6 +1,7 @@
 package net.dwebfoxs.italianspecialty.datagen;
 
 import net.dwebfoxs.italianspecialty.block.ItaSpBlocks;
+import net.dwebfoxs.italianspecialty.item.ItaSpItems;
 import net.dwebfoxs.italianspecialty.util.ItaSpTags;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
@@ -30,5 +31,16 @@ public class ItaSpItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(ItaSpBlocks.OLIVE_WOOD.asItem())
                 .add(ItaSpBlocks.STRIPPED_OLIVE_LOG.asItem())
                 .add(ItaSpBlocks.STRIPPED_OLIVE_WOOD.asItem());
+
+        getOrCreateTagBuilder(ItaSpTags.Items.KNIVES)
+                .add(ItaSpItems.IRON_KNIFE)
+                .add(ItaSpItems.GOLDEN_KNIFE)
+                .add(ItaSpItems.DIAMOND_KNIFE)
+                .add(ItaSpItems.NETHERITE_KNIFE);
+
+        getOrCreateTagBuilder(ItemTags.DURABILITY_ENCHANTABLE)
+                .addTag(ItaSpTags.Items.KNIVES);
+        getOrCreateTagBuilder(ItemTags.FIRE_ASPECT_ENCHANTABLE)
+                .addTag(ItaSpTags.Items.KNIVES);
     }
 }

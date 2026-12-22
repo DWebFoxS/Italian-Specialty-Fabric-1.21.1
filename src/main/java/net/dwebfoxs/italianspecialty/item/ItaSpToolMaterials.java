@@ -11,7 +11,8 @@ import net.minecraft.registry.tag.TagKey;
 import java.util.function.Supplier;
 
 public enum ItaSpToolMaterials implements ToolMaterial {
-    ROLLING_PIN(BlockTags.INCORRECT_FOR_WOODEN_TOOL, 60, 2.0F, 2.0F, 10, () -> Ingredient.ofItems(Items.OAK_PLANKS));
+    ROLLING_PIN(BlockTags.INCORRECT_FOR_WOODEN_TOOL, 60, 2.0F, 2.0F, 10, () -> Ingredient.ofItems(Items.OAK_PLANKS)),
+    KNIFES(BlockTags.INCORRECT_FOR_WOODEN_TOOL, 48, 2.0F, 2.0F, 6, () -> Ingredient.ofItems(Items.OAK_PLANKS));
 
     private final TagKey<Block> inverseTag;
     private final int itemDurability;

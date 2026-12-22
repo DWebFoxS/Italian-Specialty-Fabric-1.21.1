@@ -21,6 +21,7 @@ import net.minecraft.network.packet.Packet;
 import net.minecraft.network.packet.s2c.play.BlockEntityUpdateS2CPacket;
 import net.minecraft.recipe.RecipeEntry;
 import net.minecraft.registry.RegistryWrapper;
+import net.minecraft.registry.tag.ItemTags;
 import net.minecraft.screen.PropertyDelegate;
 import net.minecraft.screen.ScreenHandler;
 import net.minecraft.server.network.ServerPlayerEntity;
@@ -41,7 +42,7 @@ public class WoodFiredOvenBlockEntity extends BlockEntity implements ExtendedScr
 
     protected final PropertyDelegate propertyDelegate;
     private int cookTime = 0;
-    private int maxCookTime = 6000; // 6000 --> 5 minutes
+    private int maxCookTime = 2400; // 2400 --> 2 minutes
     private int fuelTime = 0;
     private int maxFuelTime = 0;
 
@@ -160,7 +161,7 @@ public class WoodFiredOvenBlockEntity extends BlockEntity implements ExtendedScr
 
     private void resetProgress() {
         this.cookTime = 0;
-        this.maxCookTime = 6000;
+        this.maxCookTime = 2400;
     }
 
     private void craftItem() {
@@ -199,8 +200,8 @@ public class WoodFiredOvenBlockEntity extends BlockEntity implements ExtendedScr
 
     private int getFuelBurnTime(ItemStack stack) {
         if (stack.isEmpty()) return 0;
-        if (stack.isIn(net.minecraft.registry.tag.ItemTags.LOGS)) {
-            return 6000;
+        if (stack.isIn(ItemTags.LOGS)) {
+            return 300;
         }
         return 0;
     }

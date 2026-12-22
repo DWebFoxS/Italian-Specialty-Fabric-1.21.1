@@ -6,14 +6,18 @@ import net.dwebfoxs.italianspecialty.block.entity.renderer.CookingPotBlockRender
 import net.dwebfoxs.italianspecialty.block.entity.renderer.CuttingBoardBlockRenderer;
 import net.dwebfoxs.italianspecialty.block.entity.renderer.RawPizzaBlockRenderer;
 import net.dwebfoxs.italianspecialty.item.ItaSpItems;
+import net.dwebfoxs.italianspecialty.particle.BleedingParticle;
+import net.dwebfoxs.italianspecialty.particle.ItaSpParticles;
 import net.dwebfoxs.italianspecialty.screen.ItaSpScreenHandlers;
 import net.dwebfoxs.italianspecialty.screen.custom.CookingPotScreen;
 import net.dwebfoxs.italianspecialty.screen.custom.RawPizzaScreen;
 import net.dwebfoxs.italianspecialty.screen.custom.WoodFiredOvenScreen;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.blockrenderlayer.v1.BlockRenderLayerMap;
+import net.fabricmc.fabric.api.client.particle.v1.ParticleFactoryRegistry;
 import net.minecraft.client.gui.screen.ingame.HandledScreens;
 import net.minecraft.client.item.ModelPredicateProviderRegistry;
+import net.minecraft.client.particle.ParticleFactory;
 import net.minecraft.client.render.RenderLayer;
 import net.minecraft.client.render.block.entity.BlockEntityRendererFactories;
 import net.minecraft.component.DataComponentTypes;
@@ -54,5 +58,7 @@ public class ItalianSpecialtyClient implements ClientModInitializer {
                     }
                     return 0f;
                 });
+
+        ParticleFactoryRegistry.getInstance().register(ItaSpParticles.BLEEDING_PARTICLE, BleedingParticle.Factory::new);
     }
 }

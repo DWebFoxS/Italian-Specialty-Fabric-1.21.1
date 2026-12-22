@@ -33,9 +33,6 @@ public class ItaSpBlocks {
     public static final Block WILD_BASIL = registerBlock("wild_basil",
             new WildBasilBlock(AbstractBlock.Settings.copy(Blocks.SHORT_GRASS)));
 
-    public static final Block COOKING_POT = registerBlock("cooking_pot",
-            new CookingPotBlock(AbstractBlock.Settings.create().nonOpaque()));
-
     public static final Block OLIVE_LOG = registerBlock("olive_log",
             new PillarBlock(AbstractBlock.Settings.copy(Blocks.OAK_LOG)));
     public static final Block OLIVE_WOOD = registerBlock("olive_wood",
@@ -66,10 +63,12 @@ public class ItaSpBlocks {
             new MargheritaBlock(AbstractBlock.Settings.create().nonOpaque().strength(0.5f).sounds(BlockSoundGroup.WOOL)),
             new Item.Settings().maxCount(1));
 
+    public static final Block COOKING_POT = registerBlock("cooking_pot",
+            new CookingPotBlock(AbstractBlock.Settings.create().nonOpaque().strength(2.0F, 6.0F)));
     public static final Block CUTTING_BOARD = registerBlock("cutting_board",
             new CuttingBoardBlock(AbstractBlock.Settings.copy(Blocks.DARK_OAK_PLANKS).nonOpaque()));
     public static final Block WOOD_FIRED_OVEN = registerBlock("wood_fired_oven",
-            new WoodFiredOvenBlock(AbstractBlock.Settings.create().nonOpaque()));
+            new WoodFiredOvenBlock(AbstractBlock.Settings.copy(Blocks.BRICKS).nonOpaque()));
 
     private static Block registerBlockWithoutItem(String name, Block block) {
         return Registry.register(Registries.BLOCK, Identifier.of(ItaliansSpecialty.MOD_ID, name), block);

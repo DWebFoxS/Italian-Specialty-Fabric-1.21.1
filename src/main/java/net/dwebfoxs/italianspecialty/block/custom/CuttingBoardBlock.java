@@ -7,6 +7,7 @@ import net.dwebfoxs.italianspecialty.item.custom.KnifeItem;
 import net.dwebfoxs.italianspecialty.recipe.CuttingRecipe;
 import net.dwebfoxs.italianspecialty.recipe.CuttingRecipeInput;
 import net.dwebfoxs.italianspecialty.recipe.ItaSpRecipes;
+import net.dwebfoxs.italianspecialty.util.ItaSpTags;
 import net.minecraft.block.*;
 import net.minecraft.block.entity.BlockEntity;
 import net.minecraft.entity.LivingEntity;
@@ -110,7 +111,7 @@ public class CuttingBoardBlock extends BlockWithEntity implements BlockEntityPro
             return ItemActionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;
         }
         ItemStack boardStack = cuttingBoard.getStack(0);
-        if (stack.getItem() instanceof KnifeItem) {
+        if (stack.isIn(ItaSpTags.Items.KNIVES)) {
             if (boardStack.isEmpty()) {
                 return ItemActionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;
             }

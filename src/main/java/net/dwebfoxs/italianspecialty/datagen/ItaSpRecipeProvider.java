@@ -62,7 +62,7 @@ public class ItaSpRecipeProvider extends FabricRecipeProvider {
                 .criterion(hasItem(ItaSpItems.TOMATO), conditionsFromItem(ItaSpItems.TOMATO))
                 .offerTo(exporter);
 
-        ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, ItaSpItems.ROLLING_PIN)
+        ShapedRecipeJsonBuilder.create(RecipeCategory.TOOLS, ItaSpItems.ROLLING_PIN)
                 .pattern("  S")
                 .pattern(" F ")
                 .pattern("S  ")
@@ -99,16 +99,24 @@ public class ItaSpRecipeProvider extends FabricRecipeProvider {
                 .input('P', ItemTags.PLANKS)
                 .criterion(hasItem(Items.STICK), conditionsFromTag(ItemTags.PLANKS))
                 .offerTo(exporter);
-
-        ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, ItaSpItems.IRON_KNIFE)
-                .pattern("   ")
-                .pattern(" I ")
-                .pattern("S  ")
-                .input('S', Items.STICK)
+        ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, ItaSpBlocks.COOKING_POT)
+                .pattern("GGG")
+                .pattern("IWI")
+                .pattern("III")
                 .input('I', Items.IRON_INGOT)
+                .input('W', Items.WATER_BUCKET)
+                .input('G', Blocks.GLASS)
                 .criterion(hasItem(Items.IRON_INGOT), conditionsFromItem(Items.IRON_INGOT))
                 .offerTo(exporter);
-        ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, ItaSpItems.PIZZA_CUTTER)
+        ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, ItaSpBlocks.WOOD_FIRED_OVEN)
+                .pattern("BBB")
+                .pattern("BLB")
+                .pattern("BBB")
+                .input('B', Blocks.BRICKS)
+                .input('L', ItemTags.LOGS)
+                .criterion(hasItem(Items.IRON_INGOT), conditionsFromItem(Items.IRON_INGOT))
+                .offerTo(exporter);
+        ShapedRecipeJsonBuilder.create(RecipeCategory.TOOLS, ItaSpItems.PIZZA_CUTTER)
                 .pattern(" II")
                 .pattern(" SI")
                 .pattern("S  ")
@@ -117,7 +125,22 @@ public class ItaSpRecipeProvider extends FabricRecipeProvider {
                 .criterion(hasItem(Items.IRON_INGOT), conditionsFromItem(Items.IRON_INGOT))
                 .offerTo(exporter);
 
+        createKnifeRecipe(exporter, RecipeCategory.TOOLS, ItaSpItems.IRON_KNIFE, Items.IRON_INGOT);
+        createKnifeRecipe(exporter, RecipeCategory.TOOLS, ItaSpItems.DIAMOND_KNIFE, Items.DIAMOND);
+        createKnifeRecipe(exporter, RecipeCategory.TOOLS, ItaSpItems.GOLDEN_KNIFE, Items.GOLD_INGOT);
+        offerNetheriteUpgradeRecipe(exporter, ItaSpItems.DIAMOND_KNIFE, RecipeCategory.TOOLS, ItaSpItems.NETHERITE_KNIFE);
+
         offer2x2CompactingRecipe(exporter, RecipeCategory.MISC, ItaSpItems.WHEAT_GRAINS, Items.WHEAT);
         offerStonecuttingRecipe(exporter, RecipeCategory.MISC, ItaSpItems.WHEAT_FLOUR, ItaSpItems.WHEAT_GRAINS);
+    }
+
+    public static void createKnifeRecipe(RecipeExporter exporter, RecipeCategory category, ItemConvertible output, ItemConvertible input) {
+        ShapedRecipeJsonBuilder.create(category, output, 1)
+                .input('#', Items.STICK)
+                .input('M', input)
+                .pattern(" M ")
+                .pattern("#  ")
+                .criterion(hasItem(input), conditionsFromItem(input))
+                .offerTo(exporter);
     }
 }

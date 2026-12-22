@@ -18,6 +18,8 @@ public class ItaSpTags {
     public static class Items {
         public static final TagKey<Item> TRANSFORMABLE_BLOCKS_TO_PLANKS = createTag("transformable_blocks_to_planks");
 
+        public static final TagKey<Item> KNIVES = createTag("knives");
+
         private static TagKey<Item> createTag(String name) {
             return TagKey.of(RegistryKeys.ITEM, Identifier.of(ItaliansSpecialty.MOD_ID, name));
         }

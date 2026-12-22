@@ -17,17 +17,24 @@ public class ItaSpBlockTagProvider extends FabricTagProvider.BlockTagProvider {
     protected void configure(RegistryWrapper.WrapperLookup lookup) {
         getOrCreateTagBuilder(BlockTags.PICKAXE_MINEABLE)
                 .add(ItaSpBlocks.SALT_ORE)
-                .add(ItaSpBlocks.SALT_BLOCK);
+                .add(ItaSpBlocks.SALT_BLOCK)
+                .add(ItaSpBlocks.COOKING_POT)
+                .add(ItaSpBlocks.WOOD_FIRED_OVEN);
 
         getOrCreateTagBuilder(BlockTags.NEEDS_STONE_TOOL)
                 .add(ItaSpBlocks.SALT_ORE)
-                .add(ItaSpBlocks.SALT_BLOCK);
+                .add(ItaSpBlocks.SALT_BLOCK)
+                .add(ItaSpBlocks.COOKING_POT)
+                .add(ItaSpBlocks.WOOD_FIRED_OVEN);
 
         getOrCreateTagBuilder(BlockTags.LOGS_THAT_BURN)
                 .add(ItaSpBlocks.OLIVE_LOG)
                 .add(ItaSpBlocks.OLIVE_WOOD)
                 .add(ItaSpBlocks.STRIPPED_OLIVE_LOG)
                 .add(ItaSpBlocks.STRIPPED_OLIVE_WOOD);
+
+        getOrCreateTagBuilder(BlockTags.AXE_MINEABLE)
+                .add(ItaSpBlocks.CUTTING_BOARD);
 
         getOrCreateTagBuilder(BlockTags.PLANKS).add(ItaSpBlocks.OLIVE_PLANKS);
         getOrCreateTagBuilder(BlockTags.LEAVES).add(ItaSpBlocks.OLIVE_LEAVES);

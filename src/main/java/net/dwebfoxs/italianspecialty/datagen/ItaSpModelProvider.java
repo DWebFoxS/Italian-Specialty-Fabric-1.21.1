@@ -79,6 +79,9 @@ public class ItaSpModelProvider extends FabricModelProvider {
         itemModelGenerator.register(ItaSpItems.MARGHERITA_SLICE, Models.GENERATED);
 
         itemModelGenerator.register(ItaSpItems.IRON_KNIFE, Models.HANDHELD);
+        itemModelGenerator.register(ItaSpItems.DIAMOND_KNIFE, Models.HANDHELD);
+        itemModelGenerator.register(ItaSpItems.GOLDEN_KNIFE, Models.HANDHELD);
+        itemModelGenerator.register(ItaSpItems.NETHERITE_KNIFE, Models.HANDHELD);
         itemModelGenerator.register(ItaSpItems.PIZZA_CUTTER, Models.HANDHELD);
     }
 }

@@ -25,7 +25,6 @@ import java.util.Map;
 import java.util.Optional;
 
 public record WoodFiredOvenRecipe(Optional<Ingredient> inputItem, boolean pizza, boolean requiresSauce, List<Topping> toppings, ItemStack output) implements Recipe<WoodFiredOvenRecipeInput> {
-
     public record Topping(Ingredient ingredient, int count) {
         public static final Codec<Topping> CODEC = RecordCodecBuilder.create(inst -> inst.group(
                 Ingredient.DISALLOW_EMPTY_CODEC.fieldOf("ingredient").forGetter(Topping::ingredient),
@@ -46,7 +45,7 @@ public record WoodFiredOvenRecipe(Optional<Ingredient> inputItem, boolean pizza,
         return list;
     }
 
-    // read Recipe JSON files --> new GrowthChamberRecipe
+    // read Recipe JSON files --> new WoodFiredOvenRecipe
 
     @Override
     public boolean matches(WoodFiredOvenRecipeInput input, World world) {

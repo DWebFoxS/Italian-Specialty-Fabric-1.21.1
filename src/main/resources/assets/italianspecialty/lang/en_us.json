@@ -21,6 +21,9 @@
   "item.italianspecialty.margherita_slice": "Margherita Slice",
 
   "item.italianspecialty.iron_knife": "Iron Knife",
+  "item.italianspecialty.diamond_knife": "Diamond Knife",
+  "item.italianspecialty.golden_knife": "Golden Knife",
+  "item.italianspecialty.netherite_knife": "Netherite Knife",
   "item.italianspecialty.pizza_cutter": "Pizza Cutter",
 
   "block.italianspecialty.salt_ore": "Salt Ore",
@@ -52,5 +55,8 @@
   "itemgroup.italianspecialty.italian_specialty_items": "Italian Specialty Items",
   "itemgroup.italianspecialty.italian_specialty_blocks": "Italian Specialty Blocks",
 
-  "stat.italianspecialty.eat_pizza_slice": "Pizza Slices Eaten"
+  "stat.italianspecialty.eat_pizza_slice": "Pizza Slices Eaten",
+
+  "effect.italianspecialty.bleeding": "Bleeding",
+  "enchantment.italianspecialty.stabber": "Stabber"
 }

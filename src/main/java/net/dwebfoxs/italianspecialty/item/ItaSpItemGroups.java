@@ -37,9 +37,12 @@ public class ItaSpItemGroups {
                         entries.add(ItaSpItems.CURD_BUCKET);
                         entries.add(ItaSpItems.MOZZARELLA);
                         entries.add(ItaSpItems.MOZZARELLA_SLICE);
-                        entries.add(ItaSpItems.IRON_KNIFE);
                         entries.add(ItaSpItems.PIZZA_CUTTER);
                         entries.add(ItaSpItems.MARGHERITA_SLICE);
+                        entries.add(ItaSpItems.IRON_KNIFE);
+                        entries.add(ItaSpItems.GOLDEN_KNIFE);
+                        entries.add(ItaSpItems.DIAMOND_KNIFE);
+                        entries.add(ItaSpItems.NETHERITE_KNIFE);
                     }).build());
 
     public static final ItemGroup ITALIAN_SPECIALTY_BLOCKS_GROUP = Registry.register(Registries.ITEM_GROUP,

@@ -4,10 +4,7 @@ import net.dwebfoxs.italianspecialty.ItaliansSpecialty;
 import net.dwebfoxs.italianspecialty.block.ItaSpBlocks;
 import net.dwebfoxs.italianspecialty.item.custom.KnifeItem;
 import net.dwebfoxs.italianspecialty.item.custom.PizzaCutterItem;
-import net.minecraft.item.AliasedBlockItem;
-import net.minecraft.item.Item;
-import net.minecraft.item.Items;
-import net.minecraft.item.SwordItem;
+import net.minecraft.item.*;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
@@ -40,10 +37,11 @@ public class ItaSpItems {
     public static final Item MOZZARELLA = registerItem("mozzarella", new Item(new Item.Settings().food(ItaSpFoodComponents.MOZZARELLA)));
     public static final Item MOZZARELLA_SLICE = registerItem("mozzarella_slice", new Item(new Item.Settings().food(ItaSpFoodComponents.MOZZARELLA_SLICE)));
 
-    public static final Item IRON_KNIFE = registerItem("iron_knife",
-            new KnifeItem(new Item.Settings().maxCount(1).maxDamage(226)));
-    public static final Item PIZZA_CUTTER = registerItem("pizza_cutter",
-            new PizzaCutterItem(new Item.Settings().maxCount(1).maxDamage(232)));
+    public static final Item IRON_KNIFE = registerItem("iron_knife", new KnifeItem(ToolMaterials.IRON, new Item.Settings()));
+    public static final Item GOLDEN_KNIFE = registerItem("golden_knife", new KnifeItem(ToolMaterials.GOLD, new Item.Settings()));
+    public static final Item DIAMOND_KNIFE = registerItem("diamond_knife", new KnifeItem(ToolMaterials.DIAMOND, new Item.Settings()));
+    public static final Item NETHERITE_KNIFE = registerItem("netherite_knife", new KnifeItem(ToolMaterials.NETHERITE, new Item.Settings()));
+    public static final Item PIZZA_CUTTER = registerItem("pizza_cutter", new PizzaCutterItem(new Item.Settings().maxCount(1).maxDamage(232)));
 
     public static final Item MARGHERITA_SLICE = registerItem("margherita_slice", new Item(new Item.Settings().food(ItaSpFoodComponents.MARGHERITA_SLICE)));
 

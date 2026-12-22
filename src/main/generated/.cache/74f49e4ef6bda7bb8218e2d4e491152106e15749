@@ -1,4 +1,4 @@
-// 1.21.1	2026-12-21T18:13:23.5494113	Italians Specialty/Model Definitions
+// 1.21.1	2026-12-22T20:52:01.6261628	Italians Specialty/Model Definitions
 58c52580b4b243c9963dbd57fbecba04d58f9e19 assets\italianspecialty\models\item\olive_oil_bottle.json
 f26dd2ea525472a89e342348c2735bfa153b978a assets\italianspecialty\models\item\pizza_cutter.json
 4cf02e76b612e8df3627ed15560ad2e965cc5784 assets\italianspecialty\blockstates\olive_leaves.json
@@ -9,9 +9,11 @@ f7a2c5c0335243f6ccf76051e9174b35262b39aa assets\italianspecialty\blockstates\woo
 dbf7dde999483caeda4f7f732c4e0e9e659fabbb assets\italianspecialty\models\item\tomato_sauce.json
 fd8f572dcc102b7af044df9fafa5471a48896012 assets\italianspecialty\models\item\mozzarella.json
 827c73659ef2ff95fe568f58b0e02e2dbe56e1c8 assets\italianspecialty\models\item\raw_pizza_dough.json
+cc2f8c8a636d49e9609445193c7c95be26dafdd1 assets\italianspecialty\models\item\golden_knife.json
 e20006bec9f9a1a48ac471dcac789cbdff1d30e7 assets\italianspecialty\models\item\olive_leaves.json
 5782e576f471a5c4c35aaa6b16c1ee3d839d7215 assets\italianspecialty\models\block\olive_leaves.json
 4e146a444644dcf6f727d43054b318f7f0ef7353 assets\italianspecialty\blockstates\salted_abomasum.json
+b229a9b6a60eb976ccfbd717750deab364f76fa0 assets\italianspecialty\models\item\diamond_knife.json
 04222fea414ddff904d75b7eb0631668f9a50d0d assets\italianspecialty\blockstates\salt_block.json
 55b5bbfdffa197b88d45375d95c1cef34ed9ef24 assets\italianspecialty\models\block\stripped_olive_log_horizontal.json
 fa3a3acff462b7c7832ed3d309656a5b2e0dd7f9 assets\italianspecialty\models\block\tomato_crop_stage4.json
@@ -47,6 +49,7 @@ e16bd9cdb5613545a07727f4e898d234ff8afad2 assets\italianspecialty\blockstates\cut
 d8ddf9b3ff9b21f2e7d578ebe811a1ba541f94b6 assets\italianspecialty\models\item\curd_bucket.json
 5f1e7534798e730aa7654f1517ea186cc5e6f4d8 assets\italianspecialty\models\block\tomato_crop_stage0.json
 9f2c6e4b9c1b17913e5d04adf4a8af8588e447e7 assets\italianspecialty\blockstates\stripped_olive_log.json
+ce86dd4cfc6e1895085b48369318ce37338031ed assets\italianspecialty\models\item\netherite_knife.json
 64700879ef12e6c65419871e2a7701ba2d49bfe6 assets\italianspecialty\models\item\margherita.json
 5416a1d1a3a08742010b09d37f0d3d6e78bb7b24 assets\italianspecialty\models\block\basil_crop_stage4.json
 96a7115ae92ae5eaaa82c95817e3c22f9bf5ade9 assets\italianspecialty\models\item\olive_log.json
