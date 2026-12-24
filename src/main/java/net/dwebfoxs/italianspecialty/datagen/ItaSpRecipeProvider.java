@@ -11,6 +11,8 @@ import net.minecraft.data.server.recipe.ShapedRecipeJsonBuilder;
 import net.minecraft.data.server.recipe.ShapelessRecipeJsonBuilder;
 import net.minecraft.item.ItemConvertible;
 import net.minecraft.item.Items;
+import net.minecraft.recipe.RecipeSerializer;
+import net.minecraft.recipe.SmokingRecipe;
 import net.minecraft.recipe.book.RecipeCategory;
 import net.minecraft.registry.RegistryWrapper;
 import net.minecraft.registry.tag.ItemTags;
@@ -26,9 +28,12 @@ public class ItaSpRecipeProvider extends FabricRecipeProvider {
     @Override
     public void generate(RecipeExporter exporter) {
         List<ItemConvertible> SALT_SMELTABLE = List.of(ItaSpBlocks.SALT_ORE);
+        List<ItemConvertible> CHILLI_SMELTABLE = List.of(ItaSpItems.CHILLI_PEPPER);
 
         offerSmelting(exporter, SALT_SMELTABLE, RecipeCategory.MISC, ItaSpItems.SALT, 0.25f, 200, "salt");
         offerBlasting(exporter, SALT_SMELTABLE, RecipeCategory.MISC, ItaSpItems.SALT, 0.25f, 100, "salt");
+
+        offerSmoking(exporter, CHILLI_SMELTABLE, RecipeCategory.FOOD, ItaSpItems.DRIED_CHILLI_PEPPER, 0.25f, 200, "chilli_pepper");
 
         offerPlanksRecipe(exporter, ItaSpBlocks.OLIVE_PLANKS, ItaSpTags.Items.TRANSFORMABLE_BLOCKS_TO_PLANKS, 4);
         offerBarkBlockRecipe(exporter, ItaSpBlocks.OLIVE_WOOD, ItaSpBlocks.OLIVE_LOG);
@@ -125,6 +130,17 @@ public class ItaSpRecipeProvider extends FabricRecipeProvider {
                 .criterion(hasItem(Items.IRON_INGOT), conditionsFromItem(Items.IRON_INGOT))
                 .offerTo(exporter);
 
+        ShapedRecipeJsonBuilder.create(RecipeCategory.FOOD, ItaSpItems.SPICY_SALAMI)
+                .pattern("SCP")
+                .pattern(" G ")
+                .pattern("   ")
+                .input('S', ItaSpItems.SALT)
+                .input('C', ItaSpItems.CHILLI_POWDER)
+                .input('P', Items.PORKCHOP)
+                .input('G', ItaSpItems.GUT)
+                .criterion(hasItem(ItaSpItems.GUT), conditionsFromItem(ItaSpItems.GUT))
+                .offerTo(exporter);
+
         createKnifeRecipe(exporter, RecipeCategory.TOOLS, ItaSpItems.IRON_KNIFE, Items.IRON_INGOT);
         createKnifeRecipe(exporter, RecipeCategory.TOOLS, ItaSpItems.DIAMOND_KNIFE, Items.DIAMOND);
         createKnifeRecipe(exporter, RecipeCategory.TOOLS, ItaSpItems.GOLDEN_KNIFE, Items.GOLD_INGOT);
@@ -142,5 +158,9 @@ public class ItaSpRecipeProvider extends FabricRecipeProvider {
                 .pattern("#  ")
                 .criterion(hasItem(input), conditionsFromItem(input))
                 .offerTo(exporter);
+    }
+
+    public static void offerSmoking(RecipeExporter exporter, List<ItemConvertible> inputs, RecipeCategory category, ItemConvertible output, float experience, int cookingTime, String group) {
+        offerMultipleOptions(exporter, RecipeSerializer.SMOKING, SmokingRecipe::new, inputs, category, output, experience, cookingTime, group, "_from_smoking");
     }
 }

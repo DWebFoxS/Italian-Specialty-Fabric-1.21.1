@@ -18,6 +18,8 @@ public class ItaSpItems {
     public static final Item CHILLI_PEPPER = registerItem("chilli_pepper", new Item(new Item.Settings().food(ItaSpFoodComponents.CHILLY_PEPPER)));
     public static final Item CHILLI_PEPPER_SEEDS = registerItem("chilli_pepper_seeds",
             new AliasedBlockItem(ItaSpBlocks.CHILLI_PEPPER_CROP, new Item.Settings()));
+    public static final Item DRIED_CHILLI_PEPPER = registerItem("dried_chilli_pepper", new Item(new Item.Settings()));
+    public static final Item CHILLI_POWDER = registerItem("chilli_powder", new Item(new Item.Settings()));
 
     public static final Item OLIVES = registerItem("olives", new Item(new Item.Settings()));
     public static final Item BASIL_LEAF = registerItem("basil_leaf",
@@ -44,6 +46,11 @@ public class ItaSpItems {
     public static final Item PIZZA_CUTTER = registerItem("pizza_cutter", new PizzaCutterItem(new Item.Settings().maxCount(1).maxDamage(232)));
 
     public static final Item MARGHERITA_SLICE = registerItem("margherita_slice", new Item(new Item.Settings().food(ItaSpFoodComponents.MARGHERITA_SLICE)));
+    public static final Item DIAVOLA_SLICE = registerItem("diavola_slice", new Item(new Item.Settings().food(ItaSpFoodComponents.DIAVOLA_SLICE)));
+
+    public static final Item GUT = registerItem("gut", new Item(new Item.Settings()));
+    public static final Item SPICY_SALAMI = registerItem("spicy_salami", new Item(new Item.Settings()));
+    public static final Item SPICY_SALAMI_SLICE = registerItem("spicy_salami_slice", new Item(new Item.Settings().food(ItaSpFoodComponents.SPICY_SALAMI_SLICE)));
 
     private static Item registerItem(String name, Item item){
         return Registry.register(Registries.ITEM, Identifier.of(ItaliansSpecialty.MOD_ID, name), item);

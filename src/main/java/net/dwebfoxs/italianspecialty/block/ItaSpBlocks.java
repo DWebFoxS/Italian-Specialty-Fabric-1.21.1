@@ -62,6 +62,9 @@ public class ItaSpBlocks {
     public static final Block MARGHERITA = registerBlock("margherita",
             new MargheritaBlock(AbstractBlock.Settings.create().nonOpaque().strength(0.5f).sounds(BlockSoundGroup.WOOL)),
             new Item.Settings().maxCount(1));
+    public static final Block DIAVOLA = registerBlock("diavola",
+            new DiavolaBlock(AbstractBlock.Settings.create().nonOpaque().strength(0.5f).sounds(BlockSoundGroup.WOOL)),
+            new Item.Settings().maxCount(1));
 
     public static final Block COOKING_POT = registerBlock("cooking_pot",
             new CookingPotBlock(AbstractBlock.Settings.create().nonOpaque().strength(2.0F, 6.0F)));

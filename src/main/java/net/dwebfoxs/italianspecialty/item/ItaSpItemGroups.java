@@ -20,7 +20,9 @@ public class ItaSpItemGroups {
                         entries.add(ItaSpItems.TOMATO_SEEDS);
                         entries.add(ItaSpItems.TOMATO_SAUCE);
                         entries.add(ItaSpItems.CHILLI_PEPPER);
+                        entries.add(ItaSpItems.DRIED_CHILLI_PEPPER);
                         entries.add(ItaSpItems.CHILLI_PEPPER_SEEDS);
+                        entries.add(ItaSpItems.CHILLI_POWDER);
                         entries.add(ItaSpItems.SALT);
                         entries.add(ItaSpItems.ABOMASUM);
                         entries.add(ItaSpBlocks.SALTED_ABOMASUM);
@@ -39,10 +41,14 @@ public class ItaSpItemGroups {
                         entries.add(ItaSpItems.MOZZARELLA_SLICE);
                         entries.add(ItaSpItems.PIZZA_CUTTER);
                         entries.add(ItaSpItems.MARGHERITA_SLICE);
+                        entries.add(ItaSpItems.DIAVOLA_SLICE);
                         entries.add(ItaSpItems.IRON_KNIFE);
                         entries.add(ItaSpItems.GOLDEN_KNIFE);
                         entries.add(ItaSpItems.DIAMOND_KNIFE);
                         entries.add(ItaSpItems.NETHERITE_KNIFE);
+                        entries.add(ItaSpItems.GUT);
+                        entries.add(ItaSpItems.SPICY_SALAMI);
+                        entries.add(ItaSpItems.SPICY_SALAMI_SLICE);
                     }).build());
 
     public static final ItemGroup ITALIAN_SPECIALTY_BLOCKS_GROUP = Registry.register(Registries.ITEM_GROUP,
@@ -63,8 +69,9 @@ public class ItaSpItemGroups {
                         entries.add(ItaSpBlocks.OLIVE_SAPLING);
                         entries.add(ItaSpBlocks.CUTTING_BOARD);
                         entries.add(ItaSpBlocks.RAW_PIZZA);
-                        entries.add(ItaSpBlocks.MARGHERITA);
                         entries.add(ItaSpBlocks.WOOD_FIRED_OVEN);
+                        entries.add(ItaSpBlocks.MARGHERITA);
+                        entries.add(ItaSpBlocks.DIAVOLA);
                     }).build());
 
     public static void registerItalianSpecialtyItemGroups() {

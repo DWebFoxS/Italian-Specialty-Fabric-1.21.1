@@ -38,6 +38,7 @@ public class ItalianSpecialtyClient implements ClientModInitializer {
         BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.RAW_PIZZA_DOUGH, RenderLayer.getCutout());
         BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.RAW_PIZZA, RenderLayer.getCutout());
         BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.MARGHERITA, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.DIAVOLA, RenderLayer.getCutout());
 
         BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.COOKING_POT, RenderLayer.getCutout());
 

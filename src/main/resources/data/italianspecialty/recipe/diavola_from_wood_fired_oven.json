@@ -1,0 +1,23 @@
+{
+  "type": "italianspecialty:wood_fired_oven",
+  "pizza": true,
+  "requires_sauce": true,
+  "toppings": [
+    {
+      "ingredient": {
+        "item": "italianspecialty:mozzarella_slice"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "item": "italianspecialty:spicy_salami_slice"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "id": "italianspecialty:diavola",
+    "count": 1
+  }
+}

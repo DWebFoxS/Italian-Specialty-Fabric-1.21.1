@@ -1,0 +1,10 @@
+{
+  "type": "italianspecialty:cutting",
+  "input": {
+    "item": "italianspecialty:spicy_salami"
+  },
+  "output": {
+    "id": "italianspecialty:spicy_salami_slice"
+  },
+  "output_count": 8
+}

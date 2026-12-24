@@ -14,6 +14,7 @@ import net.minecraft.entity.LivingEntity;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.ItemPlacementContext;
 import net.minecraft.item.ItemStack;
+import net.minecraft.item.Items;
 import net.minecraft.sound.SoundCategory;
 import net.minecraft.sound.SoundEvents;
 import net.minecraft.state.StateManager;
@@ -115,28 +116,34 @@ public class CuttingBoardBlock extends BlockWithEntity implements BlockEntityPro
             if (boardStack.isEmpty()) {
                 return ItemActionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;
             }
-
             CuttingRecipeInput recipeInput = new CuttingRecipeInput(boardStack);
             var match = world.getRecipeManager().getFirstMatch(ItaSpRecipes.CUTTING_TYPE, recipeInput, world);
-
             if (match.isEmpty()) {
                 return ItemActionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;
             }
-
             if (!world.isClient) {
                 ItemStack result = match.get().value().craft(recipeInput, world.getRegistryManager());
-
                 boardStack.decrement(1);
-                if (boardStack.isEmpty()) {
-                    cuttingBoard.setStack(0, ItemStack.EMPTY);
-                }
-
+                if (boardStack.isEmpty()) cuttingBoard.setStack(0, ItemStack.EMPTY);
                 ItemScatterer.spawn(world, pos.getX() + 0.5, pos.getY() + 0.35, pos.getZ() + 0.5, result);
                 stack.damage(1, player, LivingEntity.getSlotForHand(hand));
                 world.playSound(null, pos, SoundEvents.ENTITY_SHEEP_SHEAR, SoundCategory.BLOCKS, 1.0f, 1.2f);
-
                 cuttingBoard.markDirty();
                 world.updateListeners(pos, state, state, 0);
+            }
+            return ItemActionResult.SUCCESS;
+        }
+        if (stack.isOf(Items.COBBLESTONE)) {
+            if (!boardStack.isOf(ItaSpItems.DRIED_CHILLI_PEPPER)) {
+                return ItemActionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;
+            }
+            if (!world.isClient) {
+                boardStack.decrement(1);
+                if (boardStack.isEmpty()) cuttingBoard.setStack(0, ItemStack.EMPTY);
+                ItemScatterer.spawn(world, pos.getX() + 0.5, pos.getY() + 0.35, pos.getZ() + 0.5, new ItemStack(ItaSpItems.CHILLI_POWDER));
+                world.playSound(null, pos, SoundEvents.BLOCK_GRINDSTONE_USE, SoundCategory.BLOCKS, 1.0f, 1.2f);
+                cuttingBoard.markDirty();
+                world.updateListeners(pos, state, state, Block.NOTIFY_ALL);
             }
             return ItemActionResult.SUCCESS;
         }

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.25,
+  "group": "chilli_pepper",
+  "ingredient": {
+    "item": "italianspecialty:chilli_pepper"
+  },
+  "result": {
+    "id": "italianspecialty:dried_chilli_pepper"
+  }
+}
