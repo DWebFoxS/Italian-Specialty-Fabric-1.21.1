@@ -1,0 +1,15 @@
+{
+  "multipart": [
+    { "when": { "facing": "north", "oiled": "false" }, "apply": { "model": "italianspecialty:block/frying_pan" } },
+    { "when": { "facing": "east",  "oiled": "false" }, "apply": { "model": "italianspecialty:block/frying_pan", "y": 90 } },
+    { "when": { "facing": "south", "oiled": "false" }, "apply": { "model": "italianspecialty:block/frying_pan", "y": 180 } },
+    { "when": { "facing": "west",  "oiled": "false" }, "apply": { "model": "italianspecialty:block/frying_pan", "y": 270 } },
+
+    { "when": { "facing": "north", "oiled": "true" },  "apply": { "model": "italianspecialty:block/frying_pan_oiled" } },
+    { "when": { "facing": "east",  "oiled": "true" },  "apply": { "model": "italianspecialty:block/frying_pan_oiled", "y": 90 } },
+    { "when": { "facing": "south", "oiled": "true" },  "apply": { "model": "italianspecialty:block/frying_pan_oiled", "y": 180 } },
+    { "when": { "facing": "west",  "oiled": "true" },  "apply": { "model": "italianspecialty:block/frying_pan_oiled", "y": 270 } },
+
+    { "when": { "tray": "true" }, "apply": { "model": "italianspecialty:block/cooking_pot_tray" } }
+  ]
+}

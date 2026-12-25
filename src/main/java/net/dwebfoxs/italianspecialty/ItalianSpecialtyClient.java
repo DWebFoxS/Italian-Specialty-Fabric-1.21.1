@@ -4,6 +4,7 @@ import net.dwebfoxs.italianspecialty.block.ItaSpBlocks;
 import net.dwebfoxs.italianspecialty.block.entity.ItaSpBlockEntities;
 import net.dwebfoxs.italianspecialty.block.entity.renderer.CookingPotBlockRenderer;
 import net.dwebfoxs.italianspecialty.block.entity.renderer.CuttingBoardBlockRenderer;
+import net.dwebfoxs.italianspecialty.block.entity.renderer.FryingPanBlockRenderer;
 import net.dwebfoxs.italianspecialty.block.entity.renderer.RawPizzaBlockRenderer;
 import net.dwebfoxs.italianspecialty.item.ItaSpItems;
 import net.dwebfoxs.italianspecialty.particle.BleedingParticle;
@@ -33,6 +34,7 @@ public class ItalianSpecialtyClient implements ClientModInitializer {
 
         BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.BASIL_CROP, RenderLayer.getCutout());
         BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.WILD_BASIL, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.WILD_TOMATO, RenderLayer.getCutout());
         BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.OLIVE_SAPLING, RenderLayer.getCutout());
         BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.OLIVE_OIL_BOTTLE, RenderLayer.getTranslucent());
         BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.RAW_PIZZA_DOUGH, RenderLayer.getCutout());
@@ -41,6 +43,7 @@ public class ItalianSpecialtyClient implements ClientModInitializer {
         BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.DIAVOLA, RenderLayer.getCutout());
 
         BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.COOKING_POT, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.FRYING_PAN, RenderLayer.getCutout());
 
         HandledScreens.register(ItaSpScreenHandlers.COOKING_POT_SCREEN_HANDLER, CookingPotScreen::new);
         HandledScreens.register(ItaSpScreenHandlers.RAW_PIZZA_SCREEN_HANDLER, RawPizzaScreen::new);
@@ -49,6 +52,7 @@ public class ItalianSpecialtyClient implements ClientModInitializer {
         BlockEntityRendererFactories.register(ItaSpBlockEntities.COOKING_POT_BE, CookingPotBlockRenderer::new);
         BlockEntityRendererFactories.register(ItaSpBlockEntities.CUTTING_BOARD_BE, CuttingBoardBlockRenderer::new);
         BlockEntityRendererFactories.register(ItaSpBlockEntities.RAW_PIZZA_BE, RawPizzaBlockRenderer::new);
+        BlockEntityRendererFactories.register(ItaSpBlockEntities.FRYING_PAN_BE, FryingPanBlockRenderer::new);
 
         ModelPredicateProviderRegistry.register(ItaSpBlocks.RAW_PIZZA.asItem(),
                 Identifier.of(ItaliansSpecialty.MOD_ID, "sauce"),

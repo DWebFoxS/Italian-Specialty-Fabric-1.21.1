@@ -1,8 +1,9 @@
-// 1.21.1	2026-12-24T13:03:49.0612533	Italians Specialty/Block Loot Tables
+// 1.21.1	2026-12-25T11:14:30.4578761	Italians Specialty/Block Loot Tables
 63f4a182dedf74466cb6495ce08b701423053e9e data\italianspecialty\loot_table\blocks\salt_ore.json
-e9c21fccf7570d58c017bf96d01c0e38edaf04c9 data\italianspecialty\loot_table\blocks\tomato_crop.json
 c8edf20d77f0de5c9ab780e508285cabccd79a22 data\italianspecialty\loot_table\blocks\olive_sapling.json
+e9c21fccf7570d58c017bf96d01c0e38edaf04c9 data\italianspecialty\loot_table\blocks\tomato_crop.json
 73504af2e1e1dd57e552ecb6224e11954688b5f4 data\italianspecialty\loot_table\blocks\wood_fired_oven.json
+b1e98a2d5c471da7c93b4ab1bc985e1f34bc930e data\italianspecialty\loot_table\blocks\frying_pan.json
 331fe0e417742f01a21c6eb41ef371f4b4199488 data\italianspecialty\loot_table\blocks\stripped_olive_log.json
 0e8da5270e3abfc2bc9fe18377a599f96b2e8252 data\italianspecialty\loot_table\blocks\raw_pizza.json
 1f19b8aed9487907fd74909ff2948584ecfb1695 data\italianspecialty\loot_table\blocks\salt_block.json
@@ -16,6 +17,7 @@ a005bcebb7aafcc411a61c48fca1a4ccf90d9cc1 data\italianspecialty\loot_table\blocks
 8dce69bb53a519a1f124a4c7a53b0e9ee23e5765 data\italianspecialty\loot_table\blocks\olive_leaves.json
 506d2e11652e9e20b3c731bebcd271388f7e1177 data\italianspecialty\loot_table\blocks\dried_abomasum.json
 3834d3bfbe8d1b6cfd8c4d501658d219da9cfe60 data\italianspecialty\loot_table\blocks\olive_wood.json
+4fd4bf790aed3453ea694d5d96028223db25f3ad data\italianspecialty\loot_table\blocks\wild_tomato.json
 54f846576663af744512f13b8ca72df9cf1fd2df data\italianspecialty\loot_table\blocks\salted_abomasum.json
 477bc543e395119cdb2b6bd8f7a30138e1f9753c data\italianspecialty\loot_table\blocks\olive_log.json
 9dcc4f237c6cdf8ce5da17027e698cd4869b98a4 data\italianspecialty\loot_table\blocks\cutting_board.json

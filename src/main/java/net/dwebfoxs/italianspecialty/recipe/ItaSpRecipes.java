@@ -45,6 +45,19 @@ public class ItaSpRecipes {
                 }
             });
 
+    public static final RecipeSerializer<FryingPanRecipe> FRYING_PAN_SERIALIZER = Registry.register(
+            Registries.RECIPE_SERIALIZER, Identifier.of(ItaliansSpecialty.MOD_ID, "frying_pan"),
+                new FryingPanRecipe.Serializer());
+    public static final RecipeType<FryingPanRecipe> FRYING_PAN_TYPE = Registry.register(
+            Registries.RECIPE_TYPE,
+            Identifier.of(ItaliansSpecialty.MOD_ID, "frying_pan"),
+            new RecipeType<>() {
+                @Override
+                public String toString() {
+                    return "frying_pan";
+                }
+            });
+
     public static void registerRecipes() {
         ItaliansSpecialty.LOGGER.info("Registering recipes for " + ItaliansSpecialty.MOD_ID);
     }

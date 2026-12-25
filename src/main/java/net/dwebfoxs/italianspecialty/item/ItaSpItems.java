@@ -2,6 +2,7 @@ package net.dwebfoxs.italianspecialty.item;
 
 import net.dwebfoxs.italianspecialty.ItaliansSpecialty;
 import net.dwebfoxs.italianspecialty.block.ItaSpBlocks;
+import net.dwebfoxs.italianspecialty.item.custom.FryingPanItem;
 import net.dwebfoxs.italianspecialty.item.custom.KnifeItem;
 import net.dwebfoxs.italianspecialty.item.custom.PizzaCutterItem;
 import net.minecraft.item.*;
@@ -27,7 +28,7 @@ public class ItaSpItems {
 
     public static final Item SALT = registerItem("salt", new Item(new Item.Settings()));
     public static final Item ABOMASUM = registerItem("abomasum", new Item(new Item.Settings()));
-    public static final Item BOTTLED_RENNET = registerItem("bottled_rennet", new Item(new Item.Settings()));
+    public static final Item BOTTLED_RENNET = registerItem("bottled_rennet", new Item(new Item.Settings().recipeRemainder(Items.GLASS_BOTTLE)));
     public static final Item WHEAT_GRAINS = registerItem("wheat_grains", new Item(new Item.Settings()));
     public static final Item WHEAT_FLOUR = registerItem("wheat_flour", new Item(new Item.Settings()));
     public static final Item YEAST_CUBE = registerItem("yeast_cube", new Item(new Item.Settings()));
@@ -51,6 +52,11 @@ public class ItaSpItems {
     public static final Item GUT = registerItem("gut", new Item(new Item.Settings()));
     public static final Item SPICY_SALAMI = registerItem("spicy_salami", new Item(new Item.Settings()));
     public static final Item SPICY_SALAMI_SLICE = registerItem("spicy_salami_slice", new Item(new Item.Settings().food(ItaSpFoodComponents.SPICY_SALAMI_SLICE)));
+    public static final Item SAUTEED_MUSHROOM = registerItem("sauteed_mushroom", new Item(new Item.Settings().food(ItaSpFoodComponents.SAUTEED_MUSHROOM)));
+    public static final Item RAW_HAM = registerItem("raw_ham", new Item(new Item.Settings().food(ItaSpFoodComponents.RAW_HAM).maxCount(16)));
+
+    public static final Item FRYING_PAN = registerItem("frying_pan",
+            new FryingPanItem(ItaSpBlocks.FRYING_PAN, new Item.Settings().maxDamage(256).attributeModifiers(SwordItem.createAttributeModifiers(ToolMaterials.IRON, 3, -3.0f))));
 
     private static Item registerItem(String name, Item item){
         return Registry.register(Registries.ITEM, Identifier.of(ItaliansSpecialty.MOD_ID, name), item);

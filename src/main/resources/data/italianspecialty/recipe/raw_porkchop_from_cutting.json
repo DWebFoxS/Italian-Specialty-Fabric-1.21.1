@@ -1,0 +1,10 @@
+{
+  "type": "italianspecialty:cutting",
+  "input": {
+    "item": "italianspecialty:raw_ham"
+  },
+  "output": {
+    "id": "minecraft:porkchop"
+  },
+  "output_count": 2
+}

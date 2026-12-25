@@ -23,6 +23,10 @@
   "item.italianspecialty.chilli_powder": "Chilli Powder",
   "item.italianspecialty.spicy_salami": "Spicy Salami",
   "item.italianspecialty.spicy_salami_slice": "Spicy Salami Slice",
+  "item.italianspecialty.sauteed_mushroom": "Sautéed Mushroom",
+  "item.italianspecialty.raw_ham": "Raw Ham",
+  "item.italianspecialty.cured_ham": "Cured Ham",
+  "item.italianspecialty.brine_bottle": "Brine Bottle",
 
   "item.italianspecialty.iron_knife": "Iron Knife",
   "item.italianspecialty.diamond_knife": "Diamond Knife",
@@ -47,10 +51,12 @@
   "block.italianspecialty.chilli_pepper_crop": "Chilli Pepper Crop",
   "block.italianspecialty.basil_crop": "Basil Crop",
   "block.italianspecialty.wild_basil": "Wild Basil",
+  "block.italianspecialty.wild_tomato": "Wild Tomato",
 
   "block.italianspecialty.cooking_pot": "Cooking Pot",
   "block.italianspecialty.cutting_board": "Cutting Board",
   "block.italianspecialty.wood_fired_oven": "Wood-Fired Oven",
+  "block.italianspecialty.frying_pan": "Frying Pan",
 
   "block.italianspecialty.olive_log": "Olive Log",
   "block.italianspecialty.olive_wood": "Olive Wood",

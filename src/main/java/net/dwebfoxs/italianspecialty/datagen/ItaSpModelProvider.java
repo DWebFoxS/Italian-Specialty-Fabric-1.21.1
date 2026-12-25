@@ -34,16 +34,17 @@ public class ItaSpModelProvider extends FabricModelProvider {
         blockStateModelGenerator.registerCrop(ItaSpBlocks.TOMATO_CROP, TomatoCropBlock.AGE, 0, 1, 2, 3, 4, 5, 6);
         blockStateModelGenerator.registerCrop(ItaSpBlocks.CHILLI_PEPPER_CROP, ChilliPepperCropBlock.AGE, 0, 1, 2, 3);
         blockStateModelGenerator.registerTintableCrossBlockStateWithStages(ItaSpBlocks.BASIL_CROP, BlockStateModelGenerator.TintType.NOT_TINTED, BasilCropBlock.AGE, 0, 1, 2, 3, 4, 5);
+
         blockStateModelGenerator.registerTintableCross(ItaSpBlocks.WILD_BASIL, BlockStateModelGenerator.TintType.NOT_TINTED);
+        blockStateModelGenerator.registerTintableCross(ItaSpBlocks.WILD_TOMATO, BlockStateModelGenerator.TintType.NOT_TINTED);
 
         blockStateModelGenerator.registerLog(ItaSpBlocks.OLIVE_LOG).log(ItaSpBlocks.OLIVE_LOG).wood(ItaSpBlocks.OLIVE_WOOD);
         blockStateModelGenerator.registerLog(ItaSpBlocks.STRIPPED_OLIVE_LOG).log(ItaSpBlocks.STRIPPED_OLIVE_LOG).wood(ItaSpBlocks.STRIPPED_OLIVE_WOOD);
-
         blockStateModelGenerator.registerSimpleCubeAll(ItaSpBlocks.OLIVE_PLANKS);
         blockStateModelGenerator.registerSingleton(ItaSpBlocks.OLIVE_LEAVES, TexturedModel.LEAVES);
         blockStateModelGenerator.registerTintableCrossBlockState(ItaSpBlocks.OLIVE_SAPLING, BlockStateModelGenerator.TintType.NOT_TINTED);
-
         blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ItaSpBlocks.OLIVE_OIL_BOTTLE);
+
         blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ItaSpBlocks.CUTTING_BOARD);
 
         blockStateModelGenerator.blockStateCollector.accept(VariantsBlockStateSupplier.create(ItaSpBlocks.MARGHERITA).coordinate(bitesModels(MargheritaBlock.BITES, MargheritaBlock.MAX_BITES, "margherita")).coordinate(BlockStateModelGenerator.createNorthDefaultHorizontalRotationStates()));
@@ -82,6 +83,8 @@ public class ItaSpModelProvider extends FabricModelProvider {
         itemModelGenerator.register(ItaSpItems.CHILLI_POWDER, Models.GENERATED);
         itemModelGenerator.register(ItaSpItems.SPICY_SALAMI, Models.GENERATED);
         itemModelGenerator.register(ItaSpItems.SPICY_SALAMI_SLICE, Models.GENERATED);
+        itemModelGenerator.register(ItaSpItems.SAUTEED_MUSHROOM, Models.GENERATED);
+        itemModelGenerator.register(ItaSpItems.RAW_HAM, Models.HANDHELD);
 
         itemModelGenerator.register(ItaSpBlocks.OLIVE_SAPLING.asItem(), Models.GENERATED);
         itemModelGenerator.register(ItaSpItems.OLIVES, Models.GENERATED);

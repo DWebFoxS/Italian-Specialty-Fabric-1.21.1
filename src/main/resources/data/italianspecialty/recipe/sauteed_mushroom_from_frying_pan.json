@@ -1,0 +1,10 @@
+{
+  "type": "italianspecialty:frying_pan",
+  "input": {
+    "item": "minecraft:brown_mushroom"
+  },
+  "output": {
+    "id": "italianspecialty:sauteed_mushroom",
+    "count": 1
+  }
+}

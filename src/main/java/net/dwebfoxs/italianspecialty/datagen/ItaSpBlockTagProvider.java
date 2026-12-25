@@ -19,13 +19,15 @@ public class ItaSpBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(ItaSpBlocks.SALT_ORE)
                 .add(ItaSpBlocks.SALT_BLOCK)
                 .add(ItaSpBlocks.COOKING_POT)
-                .add(ItaSpBlocks.WOOD_FIRED_OVEN);
+                .add(ItaSpBlocks.WOOD_FIRED_OVEN)
+                .add(ItaSpBlocks.FRYING_PAN);
 
         getOrCreateTagBuilder(BlockTags.NEEDS_STONE_TOOL)
                 .add(ItaSpBlocks.SALT_ORE)
                 .add(ItaSpBlocks.SALT_BLOCK)
                 .add(ItaSpBlocks.COOKING_POT)
-                .add(ItaSpBlocks.WOOD_FIRED_OVEN);
+                .add(ItaSpBlocks.WOOD_FIRED_OVEN)
+                .add(ItaSpBlocks.FRYING_PAN);
 
         getOrCreateTagBuilder(BlockTags.LOGS_THAT_BURN)
                 .add(ItaSpBlocks.OLIVE_LOG)

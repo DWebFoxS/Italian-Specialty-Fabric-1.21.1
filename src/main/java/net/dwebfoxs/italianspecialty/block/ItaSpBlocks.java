@@ -5,9 +5,7 @@ import net.dwebfoxs.italianspecialty.block.custom.*;
 import net.dwebfoxs.italianspecialty.world.tree.ItaSpSaplingGenerators;
 import net.minecraft.block.*;
 import net.minecraft.block.piston.PistonBehavior;
-import net.minecraft.item.BlockItem;
-import net.minecraft.item.Item;
-import net.minecraft.item.Items;
+import net.minecraft.item.*;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.sound.BlockSoundGroup;
@@ -30,8 +28,11 @@ public class ItaSpBlocks {
 
     public static final Block BASIL_CROP = registerBlockWithoutItem("basil_crop",
             new BasilCropBlock(AbstractBlock.Settings.create().noCollision().ticksRandomly().breakInstantly().sounds(BlockSoundGroup.CROP).pistonBehavior(PistonBehavior.DESTROY)));
+
     public static final Block WILD_BASIL = registerBlock("wild_basil",
             new WildBasilBlock(AbstractBlock.Settings.copy(Blocks.SHORT_GRASS)));
+    public static final Block WILD_TOMATO = registerBlock("wild_tomato",
+            new WildTomatoBlock(AbstractBlock.Settings.copy(Blocks.SHORT_GRASS)));
 
     public static final Block OLIVE_LOG = registerBlock("olive_log",
             new PillarBlock(AbstractBlock.Settings.copy(Blocks.OAK_LOG)));
@@ -52,7 +53,7 @@ public class ItaSpBlocks {
 
     public static final Block OLIVE_OIL_BOTTLE = registerBlock("olive_oil_bottle",
             new OliveOilBottleBlock(AbstractBlock.Settings.create().strength(0.1f).sounds(BlockSoundGroup.GLASS).nonOpaque().pistonBehavior(PistonBehavior.DESTROY)),
-            new Item.Settings().maxCount(16).recipeRemainder(Items.GLASS_BOTTLE));
+            new Item.Settings().maxCount(16).recipeRemainder(Items.GLASS_BOTTLE).maxDamage(20));
 
     public static final Block RAW_PIZZA_DOUGH = registerBlock("raw_pizza_dough",
             new RawPizzaDoughBlock(AbstractBlock.Settings.create().nonOpaque().strength(0.1f).sounds(BlockSoundGroup.WOOL)));
@@ -72,6 +73,9 @@ public class ItaSpBlocks {
             new CuttingBoardBlock(AbstractBlock.Settings.copy(Blocks.DARK_OAK_PLANKS).nonOpaque()));
     public static final Block WOOD_FIRED_OVEN = registerBlock("wood_fired_oven",
             new WoodFiredOvenBlock(AbstractBlock.Settings.copy(Blocks.BRICKS).nonOpaque()));
+    public static final Block FRYING_PAN = registerBlock("frying_pan",
+            new FryingPanBlock(AbstractBlock.Settings.create().nonOpaque().strength(2.0F, 6.0F)));
+
 
     private static Block registerBlockWithoutItem(String name, Block block) {
         return Registry.register(Registries.BLOCK, Identifier.of(ItaliansSpecialty.MOD_ID, name), block);

@@ -3,8 +3,6 @@ package net.dwebfoxs.italianspecialty.block.custom;
 import com.mojang.serialization.MapCodec;
 import net.dwebfoxs.italianspecialty.block.entity.custom.CuttingBoardBlockEntity;
 import net.dwebfoxs.italianspecialty.item.ItaSpItems;
-import net.dwebfoxs.italianspecialty.item.custom.KnifeItem;
-import net.dwebfoxs.italianspecialty.recipe.CuttingRecipe;
 import net.dwebfoxs.italianspecialty.recipe.CuttingRecipeInput;
 import net.dwebfoxs.italianspecialty.recipe.ItaSpRecipes;
 import net.dwebfoxs.italianspecialty.util.ItaSpTags;

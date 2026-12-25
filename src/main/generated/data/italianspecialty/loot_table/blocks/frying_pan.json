@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "function": "minecraft:copy_components",
+              "include": [
+                "minecraft:damage"
+              ],
+              "source": "block_entity"
+            }
+          ],
+          "name": "italianspecialty:frying_pan"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

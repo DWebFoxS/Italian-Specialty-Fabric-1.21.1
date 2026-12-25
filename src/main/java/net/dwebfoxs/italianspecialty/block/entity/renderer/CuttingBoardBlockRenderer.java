@@ -31,7 +31,7 @@ public class CuttingBoardBlockRenderer implements BlockEntityRenderer<CuttingBoa
 
         for (int i = 0; i < copies; i++) {
             matrices.push();
-            matrices.translate(0.5f, 0.1f + i * 0.03f, 0.5f);
+            matrices.translate(0.5f, 0.08f + i * 0.03f, 0.5f);
             matrices.scale(0.5f, 0.5f, 0.5f);
             matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(direction + i * 15f));
             matrices.multiply(RotationAxis.POSITIVE_X.rotationDegrees(90f));

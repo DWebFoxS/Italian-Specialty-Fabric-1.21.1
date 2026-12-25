@@ -11,6 +11,8 @@ public class ItaSpFoodComponents {
     public static final FoodComponent MOZZARELLA = new FoodComponent.Builder().nutrition(5).saturationModifier(0.5f).build();
     public static final FoodComponent MOZZARELLA_SLICE = new FoodComponent.Builder().nutrition(2).saturationModifier(0.3f).build();
     public static final FoodComponent SPICY_SALAMI_SLICE = new FoodComponent.Builder().nutrition(1).saturationModifier(0.2f).build();
+    public static final FoodComponent SAUTEED_MUSHROOM = new FoodComponent.Builder().nutrition(2).saturationModifier(0.3f).build();
+    public static final FoodComponent RAW_HAM = new FoodComponent.Builder().nutrition(3).saturationModifier(0.5f).build();
 
     public static final FoodComponent MARGHERITA_SLICE = new FoodComponent.Builder().nutrition(6).saturationModifier(0.5f).build();
     public static final FoodComponent DIAVOLA_SLICE = new FoodComponent.Builder().nutrition(6).saturationModifier(0.5f).build();

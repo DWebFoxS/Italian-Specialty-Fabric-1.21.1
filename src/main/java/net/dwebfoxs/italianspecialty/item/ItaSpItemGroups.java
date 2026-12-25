@@ -49,6 +49,8 @@ public class ItaSpItemGroups {
                         entries.add(ItaSpItems.GUT);
                         entries.add(ItaSpItems.SPICY_SALAMI);
                         entries.add(ItaSpItems.SPICY_SALAMI_SLICE);
+                        entries.add(ItaSpItems.SAUTEED_MUSHROOM);
+                        entries.add(ItaSpItems.RAW_HAM);
                     }).build());
 
     public static final ItemGroup ITALIAN_SPECIALTY_BLOCKS_GROUP = Registry.register(Registries.ITEM_GROUP,
@@ -60,6 +62,7 @@ public class ItaSpItemGroups {
                         entries.add(ItaSpBlocks.SALT_BLOCK);
                         entries.add(ItaSpBlocks.COOKING_POT);
                         entries.add(ItaSpBlocks.WILD_BASIL);
+                        entries.add(ItaSpBlocks.WILD_TOMATO);
                         entries.add(ItaSpBlocks.OLIVE_LOG);
                         entries.add(ItaSpBlocks.OLIVE_WOOD);
                         entries.add(ItaSpBlocks.STRIPPED_OLIVE_LOG);
@@ -68,6 +71,7 @@ public class ItaSpItemGroups {
                         entries.add(ItaSpBlocks.OLIVE_LEAVES);
                         entries.add(ItaSpBlocks.OLIVE_SAPLING);
                         entries.add(ItaSpBlocks.CUTTING_BOARD);
+                        entries.add(ItaSpBlocks.FRYING_PAN);
                         entries.add(ItaSpBlocks.RAW_PIZZA);
                         entries.add(ItaSpBlocks.WOOD_FIRED_OVEN);
                         entries.add(ItaSpBlocks.MARGHERITA);

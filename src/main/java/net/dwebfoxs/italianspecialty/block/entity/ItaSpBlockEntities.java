@@ -2,10 +2,7 @@ package net.dwebfoxs.italianspecialty.block.entity;
 
 import net.dwebfoxs.italianspecialty.ItaliansSpecialty;
 import net.dwebfoxs.italianspecialty.block.ItaSpBlocks;
-import net.dwebfoxs.italianspecialty.block.entity.custom.CookingPotBlockEntity;
-import net.dwebfoxs.italianspecialty.block.entity.custom.CuttingBoardBlockEntity;
-import net.dwebfoxs.italianspecialty.block.entity.custom.RawPizzaBlockEntity;
-import net.dwebfoxs.italianspecialty.block.entity.custom.WoodFiredOvenBlockEntity;
+import net.dwebfoxs.italianspecialty.block.entity.custom.*;
 import net.minecraft.block.entity.BlockEntityType;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
@@ -27,6 +24,10 @@ public class ItaSpBlockEntities {
     public static final BlockEntityType<WoodFiredOvenBlockEntity> WOOD_FIRED_OVEN_BE =
             Registry.register(Registries.BLOCK_ENTITY_TYPE, Identifier.of(ItaliansSpecialty.MOD_ID, "wood_fired_oven_be"),
                     BlockEntityType.Builder.create(WoodFiredOvenBlockEntity::new, ItaSpBlocks.WOOD_FIRED_OVEN).build(null));
+
+    public static final BlockEntityType<FryingPanBlockEntity> FRYING_PAN_BE =
+            Registry.register(Registries.BLOCK_ENTITY_TYPE, Identifier.of(ItaliansSpecialty.MOD_ID, "frying_pan_be"),
+                    BlockEntityType.Builder.create(FryingPanBlockEntity::new, ItaSpBlocks.FRYING_PAN).build(null));
 
     public static void registerItaSpBlockEntities() {
         ItaliansSpecialty.LOGGER.info("Registering block entities for " + ItaliansSpecialty.MOD_ID);

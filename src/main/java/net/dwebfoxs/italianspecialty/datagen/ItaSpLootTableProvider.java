@@ -8,6 +8,7 @@ import net.dwebfoxs.italianspecialty.item.ItaSpItems;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricBlockLootTableProvider;
 import net.minecraft.block.Block;
+import net.minecraft.component.DataComponentTypes;
 import net.minecraft.enchantment.Enchantment;
 import net.minecraft.enchantment.Enchantments;
 import net.minecraft.item.Item;
@@ -18,6 +19,7 @@ import net.minecraft.loot.condition.TableBonusLootCondition;
 import net.minecraft.loot.entry.ItemEntry;
 import net.minecraft.loot.entry.LeafEntry;
 import net.minecraft.loot.function.ApplyBonusLootFunction;
+import net.minecraft.loot.function.CopyComponentsLootFunction;
 import net.minecraft.loot.function.SetCountLootFunction;
 import net.minecraft.loot.provider.number.ConstantLootNumberProvider;
 import net.minecraft.loot.provider.number.UniformLootNumberProvider;
@@ -61,6 +63,9 @@ public class ItaSpLootTableProvider extends FabricBlockLootTableProvider {
         this.addDrop(ItaSpBlocks.WILD_BASIL, block -> this.applyExplosionDecay(block, LootTable.builder().pool(LootPool.builder()
                 .with(ItemEntry.builder(ItaSpItems.BASIL_LEAF))
                 .apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(2.0F, 6.0F))))));
+        this.addDrop(ItaSpBlocks.WILD_TOMATO, block -> this.applyExplosionDecay(block, LootTable.builder().pool(LootPool.builder()
+                .with(ItemEntry.builder(ItaSpItems.TOMATO))
+                .apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(1.0F, 4.0F))))));
 
         addDrop(ItaSpBlocks.OLIVE_LOG);
         addDrop(ItaSpBlocks.OLIVE_WOOD);
@@ -77,6 +82,12 @@ public class ItaSpLootTableProvider extends FabricBlockLootTableProvider {
         addDrop(ItaSpBlocks.COOKING_POT);
         addDrop(ItaSpBlocks.WOOD_FIRED_OVEN);
         addDrop(ItaSpBlocks.CUTTING_BOARD);
+        addDrop(ItaSpBlocks.FRYING_PAN, LootTable.builder()
+                .pool(addSurvivesExplosionCondition(ItaSpBlocks.FRYING_PAN, LootPool.builder()
+                        .rolls(ConstantLootNumberProvider.create(1.0f))
+                        .with(ItemEntry.builder(ItaSpBlocks.FRYING_PAN)
+                                .apply(CopyComponentsLootFunction.builder(CopyComponentsLootFunction.Source.BLOCK_ENTITY)
+                                        .include(DataComponentTypes.DAMAGE))))));
     }
 
     public LootTable.Builder multipleOreDrops(Block drop, Item item, float minDrops, float maxDrops) {

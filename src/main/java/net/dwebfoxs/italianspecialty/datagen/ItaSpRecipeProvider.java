@@ -141,6 +141,16 @@ public class ItaSpRecipeProvider extends FabricRecipeProvider {
                 .criterion(hasItem(ItaSpItems.GUT), conditionsFromItem(ItaSpItems.GUT))
                 .offerTo(exporter);
 
+        ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, ItaSpBlocks.FRYING_PAN)
+                .pattern(" II")
+                .pattern("CII")
+                .pattern("SC ")
+                .input('S', Items.STICK)
+                .input('C', Items.COPPER_INGOT)
+                .input('I', Items.IRON_INGOT)
+                .criterion(hasItem(Items.IRON_INGOT), conditionsFromItem(Items.IRON_INGOT))
+                .offerTo(exporter);
+
         createKnifeRecipe(exporter, RecipeCategory.TOOLS, ItaSpItems.IRON_KNIFE, Items.IRON_INGOT);
         createKnifeRecipe(exporter, RecipeCategory.TOOLS, ItaSpItems.DIAMOND_KNIFE, Items.DIAMOND);
         createKnifeRecipe(exporter, RecipeCategory.TOOLS, ItaSpItems.GOLDEN_KNIFE, Items.GOLD_INGOT);

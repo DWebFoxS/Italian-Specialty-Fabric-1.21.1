@@ -14,11 +14,9 @@ import net.minecraft.util.math.intprovider.ConstantIntProvider;
 import net.minecraft.util.math.intprovider.UniformIntProvider;
 import net.minecraft.world.gen.feature.*;
 import net.minecraft.world.gen.feature.size.TwoLayersFeatureSize;
-import net.minecraft.world.gen.foliage.BlobFoliagePlacer;
 import net.minecraft.world.gen.foliage.RandomSpreadFoliagePlacer;
 import net.minecraft.world.gen.stateprovider.BlockStateProvider;
 import net.minecraft.world.gen.trunk.BendingTrunkPlacer;
-import net.minecraft.world.gen.trunk.StraightTrunkPlacer;
 
 import java.util.List;
 
@@ -26,6 +24,7 @@ public class ItaSpConfiguredFeatures {
     public static final RegistryKey<ConfiguredFeature<?, ?>> SALT_ORE_KEY = registryKey("salt_ore");
 
     public static final RegistryKey<ConfiguredFeature<?, ?>> WILD_BASIL_KEY = registryKey("wild_basil");
+    public static final RegistryKey<ConfiguredFeature<?, ?>> WILD_TOMATO_KEY = registryKey("wild_tomato");
 
     public static final RegistryKey<ConfiguredFeature<?, ?>> OLIVE_KEY = registryKey("olive");
 
@@ -40,6 +39,10 @@ public class ItaSpConfiguredFeatures {
         register(context, WILD_BASIL_KEY, Feature.RANDOM_PATCH,
                 ConfiguredFeatures.createRandomPatchFeatureConfig(Feature.SIMPLE_BLOCK,
                         new SimpleBlockFeatureConfig(BlockStateProvider.of(ItaSpBlocks.WILD_BASIL.getDefaultState())),
+                        List.of(Blocks.GRASS_BLOCK)));
+        register(context, WILD_TOMATO_KEY, Feature.RANDOM_PATCH,
+                ConfiguredFeatures.createRandomPatchFeatureConfig(Feature.SIMPLE_BLOCK,
+                        new SimpleBlockFeatureConfig(BlockStateProvider.of(ItaSpBlocks.WILD_TOMATO.getDefaultState())),
                         List.of(Blocks.GRASS_BLOCK)));
 
         register(context, OLIVE_KEY, Feature.TREE, new TreeFeatureConfig.Builder(
