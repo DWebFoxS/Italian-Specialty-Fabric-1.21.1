@@ -1,0 +1,10 @@
+{
+  "type": "italianspecialty:cutting",
+  "input": {
+    "item": "italianspecialty:raw_tuna"
+  },
+  "output": {
+    "id": "italianspecialty:raw_tuna_fillet"
+  },
+  "output_count": 2
+}

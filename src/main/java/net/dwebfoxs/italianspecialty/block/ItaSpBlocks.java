@@ -16,6 +16,8 @@ public class ItaSpBlocks {
             new Block(AbstractBlock.Settings.create().strength(3f).requiresTool().sounds(BlockSoundGroup.STONE)));
     public static final Block SALT_BLOCK = registerBlock("salt_block",
             new Block(AbstractBlock.Settings.create().strength(4f).requiresTool().sounds(BlockSoundGroup.STONE)));
+    public static final Block SALT_LANTERN = registerBlock("salt_lantern",
+            new SaltLanternBlock(AbstractBlock.Settings.create().strength(4f).requiresTool().sounds(BlockSoundGroup.STONE).luminance(state -> 15)));
     public static final Block SALTED_ABOMASUM = registerBlock("salted_abomasum",
             new SaltedAbomasumBlock(AbstractBlock.Settings.create().nonOpaque().ticksRandomly().strength(0.2f).sounds(BlockSoundGroup.SAND)));
     public static final Block DRIED_ABOMASUM = registerBlock("dried_abomasum",
@@ -25,6 +27,8 @@ public class ItaSpBlocks {
             new TomatoCropBlock(AbstractBlock.Settings.create().noCollision().ticksRandomly().breakInstantly().sounds(BlockSoundGroup.CROP).pistonBehavior(PistonBehavior.DESTROY)));
     public static final Block CHILLI_PEPPER_CROP = registerBlockWithoutItem("chilli_pepper_crop",
             new ChilliPepperCropBlock(AbstractBlock.Settings.create().noCollision().ticksRandomly().breakInstantly().sounds(BlockSoundGroup.CROP).pistonBehavior(PistonBehavior.DESTROY)));
+    public static final Block ONION_CROP = registerBlockWithoutItem("onion_crop",
+            new OnionCropBlock(AbstractBlock.Settings.create().noCollision().ticksRandomly().breakInstantly().sounds(BlockSoundGroup.CROP).pistonBehavior(PistonBehavior.DESTROY)));
 
     public static final Block BASIL_CROP = registerBlockWithoutItem("basil_crop",
             new BasilCropBlock(AbstractBlock.Settings.create().noCollision().ticksRandomly().breakInstantly().sounds(BlockSoundGroup.CROP).pistonBehavior(PistonBehavior.DESTROY)));
@@ -53,7 +57,10 @@ public class ItaSpBlocks {
 
     public static final Block OLIVE_OIL_BOTTLE = registerBlock("olive_oil_bottle",
             new OliveOilBottleBlock(AbstractBlock.Settings.create().strength(0.1f).sounds(BlockSoundGroup.GLASS).nonOpaque().pistonBehavior(PistonBehavior.DESTROY)),
-            new Item.Settings().maxCount(16).recipeRemainder(Items.GLASS_BOTTLE).maxDamage(20));
+            new Item.Settings().recipeRemainder(Items.GLASS_BOTTLE).maxCount(16));
+    public static final Block COOKED_HAM = registerBlock("cooked_ham",
+            new CookedHamBlock(AbstractBlock.Settings.create().strength(0.5f).sounds(BlockSoundGroup.WOOL).nonOpaque().pistonBehavior(PistonBehavior.DESTROY)),
+            new Item.Settings().maxCount(16));
 
     public static final Block RAW_PIZZA_DOUGH = registerBlock("raw_pizza_dough",
             new RawPizzaDoughBlock(AbstractBlock.Settings.create().nonOpaque().strength(0.1f).sounds(BlockSoundGroup.WOOL)));
@@ -65,6 +72,12 @@ public class ItaSpBlocks {
             new Item.Settings().maxCount(1));
     public static final Block DIAVOLA = registerBlock("diavola",
             new DiavolaBlock(AbstractBlock.Settings.create().nonOpaque().strength(0.5f).sounds(BlockSoundGroup.WOOL)),
+            new Item.Settings().maxCount(1));
+    public static final Block COOKED_HAM_MUSHROOMS = registerBlock("cooked_ham_mushrooms",
+            new CookedHamMushroomsBlock(AbstractBlock.Settings.create().nonOpaque().strength(0.5f).sounds(BlockSoundGroup.WOOL)),
+            new Item.Settings().maxCount(1));
+    public static final Block TUNA_AND_ONION = registerBlock("tuna_and_onion",
+            new TunaAndOnionBlock(AbstractBlock.Settings.create().nonOpaque().strength(0.5f).sounds(BlockSoundGroup.WOOL)),
             new Item.Settings().maxCount(1));
 
     public static final Block COOKING_POT = registerBlock("cooking_pot",

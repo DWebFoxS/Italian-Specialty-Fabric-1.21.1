@@ -3,6 +3,7 @@ package net.dwebfoxs.italianspecialty.datagen;
 import net.dwebfoxs.italianspecialty.block.ItaSpBlocks;
 import net.dwebfoxs.italianspecialty.block.custom.BasilCropBlock;
 import net.dwebfoxs.italianspecialty.block.custom.ChilliPepperCropBlock;
+import net.dwebfoxs.italianspecialty.block.custom.OnionCropBlock;
 import net.dwebfoxs.italianspecialty.block.custom.TomatoCropBlock;
 import net.dwebfoxs.italianspecialty.item.ItaSpItems;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
@@ -11,6 +12,7 @@ import net.minecraft.block.Block;
 import net.minecraft.component.DataComponentTypes;
 import net.minecraft.enchantment.Enchantment;
 import net.minecraft.enchantment.Enchantments;
+import net.minecraft.entity.EntityType;
 import net.minecraft.item.Item;
 import net.minecraft.loot.LootPool;
 import net.minecraft.loot.LootTable;
@@ -36,9 +38,9 @@ public class ItaSpLootTableProvider extends FabricBlockLootTableProvider {
 
     @Override
     public void generate() {
-
         addDrop(ItaSpBlocks.SALT_ORE, multipleOreDrops(ItaSpBlocks.SALT_ORE, ItaSpItems.SALT, 3, 5));
         addDrop(ItaSpBlocks.SALT_BLOCK);
+        addDrop(ItaSpBlocks.SALT_LANTERN);
         addDrop(ItaSpBlocks.SALTED_ABOMASUM);
         addDrop(ItaSpBlocks.DRIED_ABOMASUM);
 
@@ -55,6 +57,13 @@ public class ItaSpLootTableProvider extends FabricBlockLootTableProvider {
                 .pool(LootPool.builder().with(ItemEntry.builder(ItaSpItems.BASIL_LEAF).conditionally(basilCrop)
                                 .apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(2.0f, 6.0f)))
                                 .alternatively(ItemEntry.builder(ItaSpItems.BASIL_LEAF))))));
+
+        BlockStatePropertyLootCondition.Builder onionCrop = BlockStatePropertyLootCondition.builder(ItaSpBlocks.ONION_CROP)
+                .properties(StatePredicate.Builder.create().exactMatch(OnionCropBlock.AGE, OnionCropBlock.MAX_AGE));
+        addDrop(ItaSpBlocks.ONION_CROP, applyExplosionDecay(ItaSpBlocks.ONION_CROP, LootTable.builder()
+                .pool(LootPool.builder().with(ItemEntry.builder(ItaSpItems.ONION).conditionally(onionCrop)
+                                .apply(SetCountLootFunction.builder(UniformLootNumberProvider.create(2.0f, 3.0f)))
+                                .alternatively(ItemEntry.builder(ItaSpItems.ONION))))));
 
         BlockStatePropertyLootCondition.Builder chilliCrop = BlockStatePropertyLootCondition.builder(ItaSpBlocks.CHILLI_PEPPER_CROP)
                 .properties(StatePredicate.Builder.create().exactMatch(ChilliPepperCropBlock.AGE, ChilliPepperCropBlock.MAX_AGE));

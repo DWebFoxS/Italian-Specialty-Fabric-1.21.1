@@ -6,6 +6,9 @@ import net.dwebfoxs.italianspecialty.block.entity.renderer.CookingPotBlockRender
 import net.dwebfoxs.italianspecialty.block.entity.renderer.CuttingBoardBlockRenderer;
 import net.dwebfoxs.italianspecialty.block.entity.renderer.FryingPanBlockRenderer;
 import net.dwebfoxs.italianspecialty.block.entity.renderer.RawPizzaBlockRenderer;
+import net.dwebfoxs.italianspecialty.entity.ItaSpEntities;
+import net.dwebfoxs.italianspecialty.entity.client.TunaModel;
+import net.dwebfoxs.italianspecialty.entity.client.TunaRenderer;
 import net.dwebfoxs.italianspecialty.item.ItaSpItems;
 import net.dwebfoxs.italianspecialty.particle.BleedingParticle;
 import net.dwebfoxs.italianspecialty.particle.ItaSpParticles;
@@ -16,6 +19,8 @@ import net.dwebfoxs.italianspecialty.screen.custom.WoodFiredOvenScreen;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.blockrenderlayer.v1.BlockRenderLayerMap;
 import net.fabricmc.fabric.api.client.particle.v1.ParticleFactoryRegistry;
+import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
+import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.minecraft.client.gui.screen.ingame.HandledScreens;
 import net.minecraft.client.item.ModelPredicateProviderRegistry;
 import net.minecraft.client.particle.ParticleFactory;
@@ -31,8 +36,9 @@ public class ItalianSpecialtyClient implements ClientModInitializer {
     public void onInitializeClient() {
         BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.TOMATO_CROP, RenderLayer.getCutout());
         BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.CHILLI_PEPPER_CROP, RenderLayer.getCutout());
-
         BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.BASIL_CROP, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.ONION_CROP, RenderLayer.getCutout());
+
         BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.WILD_BASIL, RenderLayer.getCutout());
         BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.WILD_TOMATO, RenderLayer.getCutout());
         BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.OLIVE_SAPLING, RenderLayer.getCutout());
@@ -41,6 +47,8 @@ public class ItalianSpecialtyClient implements ClientModInitializer {
         BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.RAW_PIZZA, RenderLayer.getCutout());
         BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.MARGHERITA, RenderLayer.getCutout());
         BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.DIAVOLA, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.COOKED_HAM_MUSHROOMS, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.TUNA_AND_ONION, RenderLayer.getCutout());
 
         BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.COOKING_POT, RenderLayer.getCutout());
         BlockRenderLayerMap.INSTANCE.putBlock(ItaSpBlocks.FRYING_PAN, RenderLayer.getCutout());
@@ -65,5 +73,8 @@ public class ItalianSpecialtyClient implements ClientModInitializer {
                 });
 
         ParticleFactoryRegistry.getInstance().register(ItaSpParticles.BLEEDING_PARTICLE, BleedingParticle.Factory::new);
+
+        EntityModelLayerRegistry.registerModelLayer(TunaModel.TUNA, TunaModel::getTexturedModelData);
+        EntityRendererRegistry.register(ItaSpEntities.TUNA, TunaRenderer::new);
     }
 }

@@ -1,0 +1,124 @@
+{
+  "variants": {
+    "cuts=0,facing=east": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_0",
+      "y": 90
+    },
+    "cuts=0,facing=north": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_0"
+    },
+    "cuts=0,facing=south": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_0",
+      "y": 180
+    },
+    "cuts=0,facing=west": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_0",
+      "y": 270
+    },
+    "cuts=1,facing=east": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_1",
+      "y": 90
+    },
+    "cuts=1,facing=north": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_1"
+    },
+    "cuts=1,facing=south": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_1",
+      "y": 180
+    },
+    "cuts=1,facing=west": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_1",
+      "y": 270
+    },
+    "cuts=2,facing=east": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_2",
+      "y": 90
+    },
+    "cuts=2,facing=north": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_2"
+    },
+    "cuts=2,facing=south": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_2",
+      "y": 180
+    },
+    "cuts=2,facing=west": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_2",
+      "y": 270
+    },
+    "cuts=3,facing=east": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_3",
+      "y": 90
+    },
+    "cuts=3,facing=north": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_3"
+    },
+    "cuts=3,facing=south": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_3",
+      "y": 180
+    },
+    "cuts=3,facing=west": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_3",
+      "y": 270
+    },
+    "cuts=4,facing=east": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_4",
+      "y": 90
+    },
+    "cuts=4,facing=north": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_4"
+    },
+    "cuts=4,facing=south": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_4",
+      "y": 180
+    },
+    "cuts=4,facing=west": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_4",
+      "y": 270
+    },
+    "cuts=5,facing=east": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_5",
+      "y": 90
+    },
+    "cuts=5,facing=north": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_5"
+    },
+    "cuts=5,facing=south": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_5",
+      "y": 180
+    },
+    "cuts=5,facing=west": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_5",
+      "y": 270
+    },
+    "cuts=6,facing=east": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_6",
+      "y": 90
+    },
+    "cuts=6,facing=north": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_6"
+    },
+    "cuts=6,facing=south": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_6",
+      "y": 180
+    },
+    "cuts=6,facing=west": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_6",
+      "y": 270
+    },
+    "cuts=7,facing=east": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_7",
+      "y": 90
+    },
+    "cuts=7,facing=north": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_7"
+    },
+    "cuts=7,facing=south": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_7",
+      "y": 180
+    },
+    "cuts=7,facing=west": {
+      "model": "italianspecialty:block/cooked_ham/cooked_ham_7",
+      "y": 270
+    }
+  }
+}

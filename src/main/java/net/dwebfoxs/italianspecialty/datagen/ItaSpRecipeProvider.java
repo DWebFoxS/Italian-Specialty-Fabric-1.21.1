@@ -28,12 +28,14 @@ public class ItaSpRecipeProvider extends FabricRecipeProvider {
     @Override
     public void generate(RecipeExporter exporter) {
         List<ItemConvertible> SALT_SMELTABLE = List.of(ItaSpBlocks.SALT_ORE);
-        List<ItemConvertible> CHILLI_SMELTABLE = List.of(ItaSpItems.CHILLI_PEPPER);
+        List<ItemConvertible> CHILLI_COOKABLE = List.of(ItaSpItems.CHILLI_PEPPER);
+        List<ItemConvertible> HAM_COOKABLE = List.of(ItaSpItems.RAW_HAM);
 
         offerSmelting(exporter, SALT_SMELTABLE, RecipeCategory.MISC, ItaSpItems.SALT, 0.25f, 200, "salt");
         offerBlasting(exporter, SALT_SMELTABLE, RecipeCategory.MISC, ItaSpItems.SALT, 0.25f, 100, "salt");
 
-        offerSmoking(exporter, CHILLI_SMELTABLE, RecipeCategory.FOOD, ItaSpItems.DRIED_CHILLI_PEPPER, 0.25f, 200, "chilli_pepper");
+        offerSmoking(exporter, CHILLI_COOKABLE, RecipeCategory.FOOD, ItaSpItems.DRIED_CHILLI_PEPPER, 0.25f, 200, "chilli_pepper");
+        offerSmoking(exporter, HAM_COOKABLE, RecipeCategory.FOOD, ItaSpBlocks.COOKED_HAM, 0.50f, 200, "cooked_ham");
 
         offerPlanksRecipe(exporter, ItaSpBlocks.OLIVE_PLANKS, ItaSpTags.Items.TRANSFORMABLE_BLOCKS_TO_PLANKS, 4);
         offerBarkBlockRecipe(exporter, ItaSpBlocks.OLIVE_WOOD, ItaSpBlocks.OLIVE_LOG);
@@ -44,6 +46,15 @@ public class ItaSpRecipeProvider extends FabricRecipeProvider {
                 .pattern("SSS")
                 .pattern("SSS")
                 .input('S', ItaSpItems.SALT)
+                .criterion(hasItem(ItaSpItems.SALT), conditionsFromItem(ItaSpItems.SALT))
+                .offerTo(exporter);
+        ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, ItaSpBlocks.SALT_LANTERN)
+                .pattern(" S ")
+                .pattern("SLS")
+                .pattern(" B ")
+                .input('S', ItaSpItems.SALT)
+                .input('L', Blocks.GLOWSTONE)
+                .input('B', Blocks.BIRCH_SLAB)
                 .criterion(hasItem(ItaSpItems.SALT), conditionsFromItem(ItaSpItems.SALT))
                 .offerTo(exporter);
 
@@ -149,6 +160,14 @@ public class ItaSpRecipeProvider extends FabricRecipeProvider {
                 .input('C', Items.COPPER_INGOT)
                 .input('I', Items.IRON_INGOT)
                 .criterion(hasItem(Items.IRON_INGOT), conditionsFromItem(Items.IRON_INGOT))
+                .offerTo(exporter);
+
+        ShapelessRecipeJsonBuilder.create(RecipeCategory.FOOD, ItaSpItems.TUNA_CAN)
+                .input(Items.IRON_INGOT)
+                .input(ItaSpItems.SALT)
+                .input(ItaSpItems.RAW_TUNA_FILLET)
+                .input(ItaSpBlocks.OLIVE_OIL_BOTTLE)
+                .criterion(hasItem(ItaSpItems.RAW_TUNA_FILLET), conditionsFromItem(ItaSpItems.RAW_TUNA_FILLET))
                 .offerTo(exporter);
 
         createKnifeRecipe(exporter, RecipeCategory.TOOLS, ItaSpItems.IRON_KNIFE, Items.IRON_INGOT);

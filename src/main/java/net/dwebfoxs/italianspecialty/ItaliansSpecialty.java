@@ -4,6 +4,8 @@ import net.dwebfoxs.italianspecialty.block.ItaSpBlocks;
 import net.dwebfoxs.italianspecialty.block.entity.ItaSpBlockEntities;
 import net.dwebfoxs.italianspecialty.effect.ItaSpEffects;
 import net.dwebfoxs.italianspecialty.enchantment.ItaSpEnchantmentEffects;
+import net.dwebfoxs.italianspecialty.entity.ItaSpEntities;
+import net.dwebfoxs.italianspecialty.entity.custom.TunaEntity;
 import net.dwebfoxs.italianspecialty.item.ItaSpItemGroups;
 import net.dwebfoxs.italianspecialty.item.ItaSpItems;
 import net.dwebfoxs.italianspecialty.particle.ItaSpParticles;
@@ -15,6 +17,7 @@ import net.dwebfoxs.italianspecialty.util.ItaSpLootTableModifiers;
 import net.dwebfoxs.italianspecialty.world.gen.ItaSpWorldGeneration;
 import net.fabricmc.api.ModInitializer;
 
+import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper;
 import net.fabricmc.fabric.api.registry.CompostingChanceRegistry;
 import net.fabricmc.fabric.api.registry.FlammableBlockRegistry;
@@ -53,11 +56,14 @@ public class ItaliansSpecialty implements ModInitializer {
         ItaSpRecipes.registerRecipes();
         ItaSpStats.registerStats();
 
+        ItaSpEntities.registerEntities();
+
         CompostingChanceRegistry.INSTANCE.add(ItaSpItems.TOMATO, 0.75f);
         CompostingChanceRegistry.INSTANCE.add(ItaSpItems.TOMATO_SEEDS, 0.25f);
         CompostingChanceRegistry.INSTANCE.add(ItaSpItems.CHILLI_PEPPER, 0.75f);
         CompostingChanceRegistry.INSTANCE.add(ItaSpItems.CHILLI_PEPPER_SEEDS, 0.25f);
         CompostingChanceRegistry.INSTANCE.add(ItaSpItems.BASIL_LEAF, 0.30f);
+        CompostingChanceRegistry.INSTANCE.add(ItaSpItems.ONION, 0.75f);
 
         StrippableBlockRegistry.register(ItaSpBlocks.OLIVE_LOG, ItaSpBlocks.STRIPPED_OLIVE_LOG);
         StrippableBlockRegistry.register(ItaSpBlocks.OLIVE_WOOD, ItaSpBlocks.STRIPPED_OLIVE_WOOD);
@@ -78,5 +84,7 @@ public class ItaliansSpecialty implements ModInitializer {
                     new TradedItem(Items.EMERALD, 9),
                     new ItemStack(ItaSpItems.ABOMASUM, 1), 10, 5, 0.2f));
         });
+
+        FabricDefaultAttributeRegistry.register(ItaSpEntities.TUNA, TunaEntity.createFishAttributes());
 	}
 }

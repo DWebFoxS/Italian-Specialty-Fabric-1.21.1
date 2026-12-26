@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.5,
+  "group": "cooked_ham",
+  "ingredient": {
+    "item": "italianspecialty:raw_ham"
+  },
+  "result": {
+    "id": "italianspecialty:cooked_ham"
+  }
+}

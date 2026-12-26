@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_salt": {
+    "has_raw_ham": {
       "conditions": {
         "items": [
           {
-            "items": "italianspecialty:salt"
+            "items": "italianspecialty:raw_ham"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "italianspecialty:brine_bottle"
+        "recipe": "italianspecialty:cooked_ham_from_smoking_raw_ham"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -21,12 +21,12 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_salt"
+      "has_raw_ham"
     ]
   ],
   "rewards": {
     "recipes": [
-      "italianspecialty:brine_bottle"
+      "italianspecialty:cooked_ham_from_smoking_raw_ham"
     ]
   }
 }

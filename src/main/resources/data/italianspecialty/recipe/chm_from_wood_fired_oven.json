@@ -1,0 +1,23 @@
+{
+  "type": "italianspecialty:wood_fired_oven",
+  "pizza": true,
+  "requires_sauce": true,
+  "toppings": [
+    {
+      "ingredient": {
+        "item": "italianspecialty:cooked_ham_slice"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "italianspecialty:sauteed_mushroom"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "id": "italianspecialty:cooked_ham_mushrooms",
+    "count": 1
+  }
+}

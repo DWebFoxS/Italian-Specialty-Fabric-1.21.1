@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:birch_slab"
+    },
+    "L": {
+      "item": "minecraft:glowstone"
+    },
+    "S": {
+      "item": "italianspecialty:salt"
+    }
+  },
+  "pattern": [
+    " S ",
+    "SLS",
+    " B "
+  ],
+  "result": {
+    "count": 1,
+    "id": "italianspecialty:salt_lantern"
+  }
+}

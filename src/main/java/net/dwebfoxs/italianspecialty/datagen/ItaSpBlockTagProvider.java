@@ -18,6 +18,7 @@ public class ItaSpBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         getOrCreateTagBuilder(BlockTags.PICKAXE_MINEABLE)
                 .add(ItaSpBlocks.SALT_ORE)
                 .add(ItaSpBlocks.SALT_BLOCK)
+                .add(ItaSpBlocks.SALT_LANTERN)
                 .add(ItaSpBlocks.COOKING_POT)
                 .add(ItaSpBlocks.WOOD_FIRED_OVEN)
                 .add(ItaSpBlocks.FRYING_PAN);
@@ -25,6 +26,7 @@ public class ItaSpBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         getOrCreateTagBuilder(BlockTags.NEEDS_STONE_TOOL)
                 .add(ItaSpBlocks.SALT_ORE)
                 .add(ItaSpBlocks.SALT_BLOCK)
+                .add(ItaSpBlocks.SALT_LANTERN)
                 .add(ItaSpBlocks.COOKING_POT)
                 .add(ItaSpBlocks.WOOD_FIRED_OVEN)
                 .add(ItaSpBlocks.FRYING_PAN);

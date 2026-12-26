@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_brine_bottle": {
+    "has_salt": {
       "conditions": {
         "items": [
           {
-            "items": "italianspecialty:brine_bottle"
+            "items": "italianspecialty:salt"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "italianspecialty:cured_ham"
+        "recipe": "italianspecialty:salt_lantern"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -21,12 +21,12 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_brine_bottle"
+      "has_salt"
     ]
   ],
   "rewards": {
     "recipes": [
-      "italianspecialty:cured_ham"
+      "italianspecialty:salt_lantern"
     ]
   }
 }

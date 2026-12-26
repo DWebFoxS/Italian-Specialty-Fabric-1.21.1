@@ -20,6 +20,7 @@ public class ItaliansSpecialtyDataGenerator implements DataGeneratorEntrypoint {
         pack.addProvider(ItaSpModelProvider::new);
         pack.addProvider(ItaSpRecipeProvider::new);
         pack.addProvider(ItaSpRegistryDataGenerator::new);
+        pack.addProvider(ItaSpEntityLootTableProvider::new);
 	}
 
     @Override

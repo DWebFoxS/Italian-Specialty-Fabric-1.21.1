@@ -13,7 +13,7 @@ import net.minecraft.util.Identifier;
 public class ItaSpItemGroups {
     public static final ItemGroup ITALIAN_SPECIALTY_ITEMS_GROUP = Registry.register(Registries.ITEM_GROUP,
             Identifier.of(ItaliansSpecialty.MOD_ID, "italian_specialty_items"),
-            FabricItemGroup.builder().icon(() -> new ItemStack(ItaSpItems.ABOMASUM))
+            FabricItemGroup.builder().icon(() -> new ItemStack(ItaSpBlocks.RAW_PIZZA_DOUGH))
                     .displayName(Text.translatable("itemgroup.italianspecialty.italian_specialty_items"))
                     .entries((displayContext, entries) -> {
                         entries.add(ItaSpItems.TOMATO);
@@ -40,8 +40,6 @@ public class ItaSpItemGroups {
                         entries.add(ItaSpItems.MOZZARELLA);
                         entries.add(ItaSpItems.MOZZARELLA_SLICE);
                         entries.add(ItaSpItems.PIZZA_CUTTER);
-                        entries.add(ItaSpItems.MARGHERITA_SLICE);
-                        entries.add(ItaSpItems.DIAVOLA_SLICE);
                         entries.add(ItaSpItems.IRON_KNIFE);
                         entries.add(ItaSpItems.GOLDEN_KNIFE);
                         entries.add(ItaSpItems.DIAMOND_KNIFE);
@@ -51,15 +49,29 @@ public class ItaSpItemGroups {
                         entries.add(ItaSpItems.SPICY_SALAMI_SLICE);
                         entries.add(ItaSpItems.SAUTEED_MUSHROOM);
                         entries.add(ItaSpItems.RAW_HAM);
+                        entries.add(ItaSpBlocks.COOKED_HAM);
+                        entries.add(ItaSpItems.COOKED_HAM_SLICE);
+                        entries.add(ItaSpItems.TUNA_SPAWN_EGG);
+                        entries.add(ItaSpItems.RAW_TUNA);
+                        entries.add(ItaSpItems.TUNA_BUCKET);
+                        entries.add(ItaSpItems.RAW_TUNA_FILLET);
+                        entries.add(ItaSpItems.TUNA_CAN);
+                        entries.add(ItaSpItems.ONION);
+                        entries.add(ItaSpItems.ONION_RINGS);
+                        entries.add(ItaSpItems.MARGHERITA_SLICE);
+                        entries.add(ItaSpItems.DIAVOLA_SLICE);
+                        entries.add(ItaSpItems.COOKED_HAM_MUSHROOMS_SLICE);
+                        entries.add(ItaSpItems.TUNA_AND_ONION_SLICE);
                     }).build());
 
     public static final ItemGroup ITALIAN_SPECIALTY_BLOCKS_GROUP = Registry.register(Registries.ITEM_GROUP,
             Identifier.of(ItaliansSpecialty.MOD_ID, "italian_specialty_blocks"),
-            FabricItemGroup.builder().icon(() -> new ItemStack(ItaSpBlocks.SALT_ORE))
+            FabricItemGroup.builder().icon(() -> new ItemStack(ItaSpBlocks.COOKING_POT))
                     .displayName(Text.translatable("itemgroup.italianspecialty.italian_specialty_blocks"))
                     .entries((displayContext, entries) -> {
                         entries.add(ItaSpBlocks.SALT_ORE);
                         entries.add(ItaSpBlocks.SALT_BLOCK);
+                        entries.add(ItaSpBlocks.SALT_LANTERN);
                         entries.add(ItaSpBlocks.COOKING_POT);
                         entries.add(ItaSpBlocks.WILD_BASIL);
                         entries.add(ItaSpBlocks.WILD_TOMATO);
@@ -76,6 +88,8 @@ public class ItaSpItemGroups {
                         entries.add(ItaSpBlocks.WOOD_FIRED_OVEN);
                         entries.add(ItaSpBlocks.MARGHERITA);
                         entries.add(ItaSpBlocks.DIAVOLA);
+                        entries.add(ItaSpBlocks.COOKED_HAM_MUSHROOMS);
+                        entries.add(ItaSpBlocks.TUNA_AND_ONION);
                     }).build());
 
     public static void registerItalianSpecialtyItemGroups() {

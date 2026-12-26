@@ -1,0 +1,10 @@
+{
+  "type": "italianspecialty:cutting",
+  "input": {
+    "item": "italianspecialty:onion"
+  },
+  "output": {
+    "id": "italianspecialty:onion_rings"
+  },
+  "output_count": 2
+}

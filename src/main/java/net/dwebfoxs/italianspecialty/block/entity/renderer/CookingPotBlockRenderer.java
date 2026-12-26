@@ -17,7 +17,7 @@ public class CookingPotBlockRenderer implements BlockEntityRenderer<CookingPotBl
     private static final float RADIUS = 0.15f;
     private static final float SCALE = 0.2f;
     private static final float BOB = 0.02f;
-    private static final float BASE_Y = 0.56f;
+    private static final float BASE_Y = 0.42f;
     private static final float DRIFT = 0.01f;
     private static final float ROCK = 4f;
     public CookingPotBlockRenderer(BlockEntityRendererFactory.Context context) {

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "italianspecialty:block/salt_lantern",
+    "top": "italianspecialty:block/salt_block",
+    "bottom": "minecraft:block/birch_planks"
+  }
+}

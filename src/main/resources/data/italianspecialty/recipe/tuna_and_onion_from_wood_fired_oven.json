@@ -1,0 +1,29 @@
+{
+  "type": "italianspecialty:wood_fired_oven",
+  "pizza": true,
+  "requires_sauce": true,
+  "toppings": [
+    {
+      "ingredient": {
+        "item": "italianspecialty:mozzarella_slice"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "item": "italianspecialty:tuna_can"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "italianspecialty:onion_rings"
+      },
+      "count": 3
+    }
+  ],
+  "result": {
+    "id": "italianspecialty:tuna_and_onion",
+    "count": 1
+  }
+}

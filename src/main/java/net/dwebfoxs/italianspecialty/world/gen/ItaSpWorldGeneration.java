@@ -5,5 +5,7 @@ public class ItaSpWorldGeneration {
         ItaSpOreGeneration.generateOres();
 
         ItaSpVegetationGeneration.generateVegetation();
+
+        ItaSpEntitySpawns.addSpawns();
     }
 }
